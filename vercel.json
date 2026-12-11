@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "meetchrisshadrick.vercel.app" }],
+      "destination": "https://www.meetchrisshadrick.com/$1",
+      "permanent": true
+    }
+  ]
+}

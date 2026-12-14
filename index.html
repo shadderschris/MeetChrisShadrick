@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
 <title>Chris Shadrick Strategy</title>
@@ -836,18 +835,17 @@ nav a,.kind,.lab,.meta dt,.meta dd,.rl dd,.cap,.note,figcaption,.filters button,
 .cv-say em{font-style:italic;font-weight:400;color:var(--g)}
 .s-intro .s-big.s-big2{font-size:clamp(26px,3.2vw,52px);line-height:1.06;letter-spacing:-.03em}
 
-/* contemporary type: Bricolage Grotesque for display, Instrument Sans for everything else */
-@font-face{font-family:"Bricolage Grotesque";src:url(fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-stretch:75% 100%;font-style:normal;font-display:swap}
+/* contemporary type: Instrument Sans throughout */
 @font-face{font-family:"Instrument Sans";src:url(fonts/instrument.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-style:normal;font-display:swap}
 @font-face{font-family:"Instrument Sans";src:url(fonts/instrument-italic.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-style:italic;font-display:swap}
-:root{--disp:"Bricolage Grotesque","Instrument Sans",system-ui,-apple-system,Arial,sans-serif;--sans:"Instrument Sans",system-ui,-apple-system,Arial,sans-serif;--serif:"Instrument Sans",system-ui,-apple-system,Arial,sans-serif}
+:root{--disp:"Instrument Sans",system-ui,-apple-system,Arial,sans-serif;--sans:"Instrument Sans",system-ui,-apple-system,Arial,sans-serif;--serif:"Instrument Sans",system-ui,-apple-system,Arial,sans-serif}
 body{font-size:17px;line-height:1.6;font-optical-sizing:auto}
-.ph,.ctitle,.s-d,.next b,.rl dt,.pull p,footer.site .fbig,.cv-name,.cv-cap b,.s-intro .s-big,.shift b,.big,.about-copy .big,.s-l,.s-f4 .s-q,.s-qb .s-t{font-weight:600;letter-spacing:-.03em;font-variation-settings:normal;font-stretch:92%}
+.ph,.ctitle,.s-d,.next b,.rl dt,.pull p,footer.site .fbig,.cv-name,.cv-cap b,.s-intro .s-big,.shift b,.big,.about-copy .big,.s-l,.s-f4 .s-q,.s-qb .s-t{font-weight:500;letter-spacing:-.04em;font-variation-settings:normal;font-stretch:100%}
 .ctitle,.ph,.cv-name.cv-say{line-height:.98}
 .pull p,.cv-say em,.s-intro .s-big b,.cv-name span+span{font-style:normal}
-.pull p{font-weight:500;line-height:1.02}
-.tc b,.ix-l b,.cv-lines b,.beh b,.habits h3,.prac h3,.takes b,.wid h3,.grid .tile:nth-child(6n) .tc b,.s-bar b{font-weight:600;letter-spacing:-.03em;font-variation-settings:normal}
-.name{font-weight:700;letter-spacing:-.035em;font-size:22px}
+.pull p{font-weight:400;line-height:1.04;letter-spacing:-.035em}
+.tc b,.ix-l b,.cv-lines b,.beh b,.habits h3,.prac h3,.takes b,.wid h3,.grid .tile:nth-child(6n) .tc b,.s-bar b{font-weight:500;letter-spacing:-.025em;font-variation-settings:normal}
+.name{font-weight:600;letter-spacing:-.03em;font-size:21px}
 .name .nr{font-family:var(--sans);font-style:normal;font-weight:500;font-size:.68em;letter-spacing:0}
 .vsk em{font-style:normal}
 .eg li{font-size:18px;line-height:1.35}

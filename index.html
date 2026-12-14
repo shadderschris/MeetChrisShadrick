@@ -1581,7 +1581,7 @@ const tiles=[...document.querySelectorAll('.grid .tile')];
 const apply=f=>{
   btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===f)));
   tiles.forEach(t=>{t.hidden=f!=='all'&&!t.dataset.k.split(' ').includes(f);});
-  const lead=['M','M','M','M'],pat=['S','Sd','S','S','Sd','S','Q','Q','Q','Q'];tiles.filter(t=>!t.hidden).forEach((t,i)=>{t.classList.remove('t-L','t-S','t-Sd','t-M','t-Q');t.classList.add('t-'+(i<4?lead[i]:pat[(i-4)%pat.length]))});
+  const lead=['M','M','M','M'],pat=['S'];tiles.filter(t=>!t.hidden).forEach((t,i)=>{t.classList.remove('t-L','t-S','t-Sd','t-M','t-Q');t.classList.add('t-'+(i<4?lead[i]:pat[(i-4)%pat.length]))});
   try{sessionStorage.setItem('cs-f',f)}catch(e){}
 };
 btns.forEach(b=>b.addEventListener('click',()=>apply(b.dataset.f)));

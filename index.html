@@ -812,6 +812,13 @@ nav a,.kind,.lab,.meta dt,.meta dd,.rl dd,.cap,.note,figcaption,.filters button,
 .gal figcaption{flex:0 0 100%}
 @media(max-width:640px){.gal .half{flex-basis:100%}}
 .split.keep>div:first-child li{text-decoration:none}
+.beh{border-top:1px solid var(--ink)}
+.beh>div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:24px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.beh b{font-family:var(--disp);font-weight:500;font-size:clamp(20px,2vw,27px);line-height:1.15;letter-spacing:-.02em;color:var(--ink)}
+.beh span{font-family:var(--sans);font-size:15px;line-height:1.5;color:var(--muted)}
+.beh span+span{color:var(--ink)}
+.beh .bh span{font-size:13px;color:var(--muted)}
+@media(max-width:700px){.beh>div{grid-template-columns:minmax(0,1fr);gap:6px}.beh .bh{display:none}}
 </style>
 </head>
 <body>
@@ -1193,7 +1200,7 @@ nav a,.kind,.lab,.meta dt,.meta dd,.rl dd,.cap,.note,figcaption,.filters button,
 <header class="ctop wrap"><a class="back" href="#work">All work</a><p class="kind">Experience and growth</p>
 <h1 class="ctitle">Giving fans access to the greatest sporting machine in the world</h1><p class="csum">A fan strategy and digital hub built for the days when there’s no race on.</p></header>
 <div class="chero"><img decoding="async" loading="lazy" src="img/mercedes-race-weekend.webp" alt="" fetchpriority="high"></div>
-<div class="wrap"><dl class="meta"><div><dt>Client</dt><dd>Mercedes-AMG Petronas F1 Team</dd></div><div><dt>Work</dt><dd>Fan research, fan strategy, digital experience, headless replatform</dd></div><div><dt>My role</dt><dd>Strategic lead, from pitch to final delivery</dd></div></dl>
+<div class="wrap"><dl class="meta"><div><dt>Client</dt><dd>Mercedes-AMG Petronas F1 Team</dd></div><div><dt>Work</dt><dd>Audience research, behavioural strategy, UX and digital experience, headless replatform</dd></div><div><dt>My role</dt><dd>Strategic lead, from pitch to final delivery</dd></div></dl>
 <div class="results"><h3 class="lab">Results</h3><dl class="rl"><div><dt>87%</dt><dd>higher fan engagement</dd></div><div><dt>22%</dt><dd>more views on non-race days</dd></div></dl></div>
 <div class="shift" role="group" aria-label="The strategic shift"><div><span>Where the category stopped</span><s>Fans who follow a driver</s></div><div><span>Where the strategy went</span><b>Fans who belong to the team</b></div></div>
 <article class="cbody">
@@ -1202,16 +1209,18 @@ nav a,.kind,.lab,.meta dt,.meta dd,.rl dd,.cap,.note,figcaption,.filters button,
 <blockquote class="pull"><p>Race days are taken care of by F1, TV and social. The website had to take care of everything else.</p></blockquote>
 <div class="blk"><h3 class="lab">The choice</h3><div class="txt"><p>Race days didn’t need the website. To build real affinity with the team, it had to look after the other days and give fans more reasons to come back again (and again).</p><div class="split keep"><div><b>Race days, left to others</b><ul><li>Formula 1</li><li>Television</li><li>Social media</li></ul></div><div><b>Every other day, on the hub</b><ul><li>Wallpapers</li><li>Gamified content and competitions</li><li>Immersive driver storytelling</li><li>Behind-the-scenes content you can’t get elsewhere</li></ul></div></div></div></div>
 <div class="blk"><h3 class="lab">The tribes</h3><div class="txt"><p>Fans aren’t one audience. Some nerd out on the technical content. Others are softer fans who love the thrill of the sport. I built the strategy around these tribes, so each one had its own way into the team.</p></div></div>
-<div class="wide"><div class="house" style="--hb:#0b2b28;--hk:#5ff0dc"><div class="hrow key"><span>Driver followers</span><b>Follow one driver first, and the team second.</b></div><div class="hrow"><span>Technical fans</span><b>Nerd out on the engineering.</b></div><div class="hrow"><span>Thrill seekers</span><b>Softer fans, in it for the thrill of the sport.</b></div><div class="hrow"><span>Players</span><b>Like a game or a competition to get stuck into.</b></div><div class="hrow"><span>Collectors</span><b>Want something to keep. Wallpapers were very popular.</b></div></div></div>
+<div class="wide"><div class="house" style="--hb:#0b2b28;--hk:#5ff0dc"><div class="hrow key"><span>Driver followers</span><b>Follow one driver first, and the team second.</b></div><div class="hrow"><span>Technical fans</span><b>Nerd out on the engineering.</b></div><div class="hrow"><span>Thrill seekers</span><b>Softer fans, in it for the thrill of the sport.</b></div><div class="hrow"><span>Players</span><b>Like a game or a competition to get stuck into.</b></div><div class="hrow"><span>Collectors</span><b>Want something of the team to keep.</b></div></div></div>
+<div class="blk"><h3 class="lab">The behaviour</h3><div class="txt"><p>People get attached to what they keep coming back to. So I set out the behaviours the site had to build, and each one became something a fan could see or do.</p></div></div>
+<div class="wide"><div class="beh"><div class="bh"><span>Behaviour to build</span><span>Why it works</span><span>How it shows up</span></div><div><b>Come back between races</b><span>Habit. A page that changes every day gives people a reason to check in.</span><span>A live countdown to the next session, with the standings and the weather at the track.</span></div><div><b>Feel close to the team</b><span>Belonging. Fans can see where the team is right now.</span><span>A “Now” panel on the homepage: Brackley on a factory day, the circuit in a race week, each with its local time.</span></div><div><b>Take part</b><span>Reward. People return to something they might win.</span><span>Competitions and prize draws, such as a VIP British Grand Prix experience.</span></div><div><b>Go deeper</b><span>Curiosity. The technical fans want to know how things work.</span><span>Explainers, such as how an F1 steering wheel works.</span></div><div><b>Keep a piece of it</b><span>Ownership. A wallpaper puts the team on a fan’s phone every day.</span><span>Wallpapers, among the most popular things on the site.</span></div><div><b>Get what others can’t</b><span>Exclusivity. Access is worth more when it’s the only place to find it.</span><span>Behind-the-scenes content and driver storytelling you can’t get elsewhere.</span></div></div></div>
 <div class="blk"><h3 class="lab">The hub</h3><div class="txt"><p>A digital hub that pulls every kind of fan engagement into one place. The interactive side runs on Monterosa, a fan engagement platform made for things like votes, quizzes, prediction games and competitions.</p><p>The site itself went headless on Contentful and Netlify, so the team could publish in real time.</p></div></div>
 <div class="wide"><figure class="gal">
 <div class="g full"><img src="img/mercedes-site.webp" alt="The Mercedes-AMG Petronas F1 Team website on a tablet showing race weekend information, and on a laptop showing an Explore More content hub" width="1800" height="876" loading="lazy" decoding="async"></div>
-<figcaption>The team's website on tablet and laptop.</figcaption>
+<figcaption>The homepage on tablet, with the “Now” panel, countdown, a competition and the standings. On laptop, the Explore More hub of articles and video.</figcaption>
 </figure></div>
 <div class="wide"><figure class="gal">
 <div class="g half fit"><img src="img/mercedes-social.webp" alt="Mobile screens of Win City social content and the team app" width="759" height="787" loading="lazy" decoding="async"></div>
 <div class="g half fit"><img src="img/mercedes-brazil.webp" alt="Mobile story celebrating Lewis Hamilton&#x27;s win in Brazil" width="482" height="640" loading="lazy" decoding="async"></div>
-<figcaption>Race weekend countdowns, social and mobile moments built for fans between and during races.</figcaption>
+<figcaption>On mobile: track weather, standings and stories, with the Win City prize draw for the Las Vegas Grand Prix.</figcaption>
 </figure></div>
 <div class="blk"><h3 class="lab">The outcome</h3><div class="txt"><p>Fan engagement went up 87%. Views on non-race days went up 22%, which is what the whole thing was built for.</p></div></div>
 <div class="blk"><h3 class="lab"></h3><div class="txt"><p>The platform had to carry the team's "All in" identity, created by Wolff Olins, at the speed of a race weekend.</p></div></div>

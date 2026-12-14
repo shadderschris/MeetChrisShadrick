@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<title>Chris Shadrick Strategy</title>
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/instrument.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}
+:root{--bg:#f6f6f4;--ink:#0e0e0e;--mute:#6b6b68;--line:#d9d9d4;--pad:max(4vw,18px)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Instrument Sans",system-ui,sans-serif;font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}ul,ol{list-style:none;margin:0;padding:0}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px var(--pad)}
+header .n{font-family:Archivo;font-weight:700;font-stretch:90%;font-size:20px;letter-spacing:-.02em}
+header nav a{margin-left:clamp(14px,2.4vw,32px);font-size:15px;color:var(--mute)}header nav a:hover{color:var(--ink)}
+.top{padding:clamp(28px,6vw,96px) var(--pad) clamp(28px,4vw,64px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+h1{grid-column:1/-1;margin:0;font-family:Archivo;font-weight:650;font-stretch:86%;font-size:clamp(38px,7.4vw,132px);line-height:.92;letter-spacing:-.045em;max-width:15ch;text-wrap:balance}
+h1 span{font-weight:250;color:var(--mute)}
+.top p{grid-column:8/-1;margin:0;font-size:clamp(16px,1.35vw,20px);line-height:1.45;max-width:38ch;align-self:end}
+.top .k{grid-column:1/7;align-self:end;font-family:Archivo;font-weight:600;font-stretch:90%;font-size:clamp(18px,1.6vw,24px);letter-spacing:-.02em}
+.wall{border-top:2px solid var(--ink)}
+.wall li{border-bottom:1px solid var(--line)}
+.wall a{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center;padding:clamp(18px,2.2vw,34px) var(--pad);transition:background .25s,color .25s}
+.cl{grid-column:1/3;font-size:14px;color:var(--mute);align-self:start;padding-top:.5em}
+.rf{grid-column:3/11;display:block}
+.was{display:block;font-family:Archivo;font-weight:300;font-stretch:100%;font-size:clamp(17px,1.9vw,30px);line-height:1.15;letter-spacing:-.02em;color:var(--mute)}
+.w{position:relative;display:inline-block}
+.w svg{position:absolute;left:-2%;top:8%;width:104%;height:84%;overflow:visible;pointer-events:none}
+.w path{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:0;color:var(--ink)}
+.rf strong{display:block;margin-top:.12em;font-family:Archivo;font-weight:700;font-stretch:84%;font-size:clamp(28px,4.3vw,76px);line-height:.96;letter-spacing:-.04em;text-wrap:balance}
+.res{grid-column:11/-1;font-size:13px;line-height:1.3;color:var(--mute);align-self:end;padding-bottom:.4em}
+.res b{display:block;font-family:Archivo;font-weight:700;font-stretch:84%;font-size:clamp(22px,2.4vw,40px);letter-spacing:-.03em;color:var(--ink);line-height:1}
+.wall img{position:absolute;right:calc(var(--pad) + 16.5%);top:50%;width:clamp(150px,17vw,280px);aspect-ratio:4/3;object-fit:cover;transform:translateY(-50%) rotate(-2deg) scale(.96);opacity:0;pointer-events:none;transition:opacity .25s,transform .35s cubic-bezier(.2,.7,.2,1);box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.go{position:absolute;left:var(--pad);bottom:clamp(18px,2.2vw,34px);font-size:13px;text-decoration:underline;text-underline-offset:3px;opacity:0;transition:opacity .2s}
+@media(hover:hover){.wall a:hover{background:var(--c);color:var(--f)}.wall a:hover .cl,.wall a:hover .was,.wall a:hover .res,.wall a:hover .res b{color:var(--f)}.wall a:hover .w path{color:var(--f)}.wall a:hover img{opacity:1;transform:translateY(-50%) rotate(-2deg) scale(1)}.wall a:hover .go{opacity:1}}
+.more{padding:clamp(36px,5vw,80px) var(--pad);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.more h2{grid-column:1/3;margin:0;font-size:14px;font-weight:400;color:var(--mute)}
+.more ul{grid-column:3/-1;columns:2;column-gap:24px}
+.more li a{display:block;break-inside:avoid;border-top:1px solid var(--line);padding:12px 0}.more b{display:block;font-family:Archivo;font-weight:600;font-stretch:90%;font-size:19px;letter-spacing:-.02em;line-height:1.2}.more span{font-size:13px;color:var(--mute)}
+.more li a:hover b{text-decoration:underline;text-underline-offset:4px}
+.ai{background:var(--ink);color:var(--bg);padding:clamp(48px,8vw,130px) var(--pad)}
+.ai p{margin:0;font-family:Archivo;font-weight:600;font-stretch:86%;font-size:clamp(28px,4.6vw,80px);line-height:.98;letter-spacing:-.04em;max-width:20ch;text-wrap:balance}
+.ai p span{font-weight:250;color:#9c9c97}
+.ai a{display:inline-block;margin-top:clamp(24px,3vw,44px);font-size:16px;text-decoration:underline;text-underline-offset:4px}
+@media(prefers-reduced-motion:no-preference){.wall li .w path{stroke-dashoffset:1;transition:stroke-dashoffset .5s cubic-bezier(.3,.7,.2,1) var(--d)}.wall.in li .w path{stroke-dashoffset:0}.wall li strong{opacity:.001;transition:opacity .4s calc(var(--d) + .35s)}.wall.in li strong{opacity:1}}
+@media(max-width:820px){.top p{grid-column:1/-1}.top .k{grid-column:1/-1}.cl{grid-column:1/-1;padding:0 0 6px}.rf{grid-column:1/-1}.res{grid-column:1/-1;padding:12px 0 0;display:flex;gap:10px;align-items:baseline}.wall img,.go{display:none}.more h2,.more ul{grid-column:1/-1}.more ul{columns:1}}
+</style></head><body>
+<header><a class="n" href="/">Chris Shadrick</a><nav><a href="/#work">Work</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav></header>
+<main>
+<section class="top"><h1>Most briefs arrive <span>with the answer already in them.</span></h1>
+<div class="k">Ten briefs, and where I took them</div>
+<p>I’m Chris Shadrick, a strategist working across brand, behaviour, business and innovation. I start with what people do and why, which is rarely where the brief starts.</p></section>
+<ol class="wall" id="wall">
+<li style="--c:#0c6b60;--f:#ffffff;--d:0ms"><a href="/#work-askmd">
+<span class="cl">Sharecare AskMD</span>
+<span class="rf"><span class="was"><span class="w">An answer to the symptom<svg viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 12.9 C 70 16.5, 130 14.4, 210 17.2 S 340 17.5, 398 9.9"/></svg></span></span><strong>The next step, from someone on your side</strong></span>
+<span class="res"><b>75m</b>users it is being rolled out to</span>
+<img src="img/askmd-get-to-know-you.webp" alt="" loading="lazy" decoding="async">
+<span class="go">Read the case</span></a></li>
+<li style="--c:#c4161c;--f:#ffffff;--d:70ms"><a href="/#work-avis">
+<span class="cl">Avis</span>
+<span class="rf"><span class="was"><span class="w">Price and the car<svg viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 10.8 C 70 10.2, 130 20.0, 210 13.1 S 340 12.8, 398 7.800000000000001"/></svg></span></span><strong>Honesty about the whole journey</strong></span>
+<span class="res"><b>68%</b>increase in direct bookings</span>
+<img src="img/avis-london.webp" alt="" loading="lazy" decoding="async">
+<span class="go">Read the case</span></a></li>
+<li style="--c:#2fd6c3;--f:#0e0e0e;--d:140ms"><a href="/#work-mercedes">
+<span class="cl">Mercedes-AMG Petronas F1 Team</span>
+<span class="rf"><span class="was"><span class="w">Fans who follow a driver<svg viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 21.9 C 70 15.6, 130 20.0, 210 15.7 S 340 17.7, 398 18.9"/></svg></span></span><strong>Fans who belong to the team</strong></span>
+<span class="res"><b>87%</b>higher fan engagement</span>
+<img src="img/mercedes-race-weekend.webp" alt="" loading="lazy" decoding="async">
+<span class="go">Read the case</span></a></li>
+<li style="--c:#002c5f;--f:#ffffff;--d:210ms"><a href="/#work-hyundai">
+<span class="cl">Hyundai</span>
+<span class="rf"><span class="was"><span class="w">A website built as a brochure<svg viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 11.8 C 70 17.6, 130 20.4, 210 16.3 S 340 18.9, 398 8.8"/></svg></span></span><strong>A website built to win the lead</strong></span>
+<span class="res"><b>No. 1</b>UK automotive website, ranked by Sophus3</span>
+<img src="img/hyundai-life.webp" alt="" loading="lazy" decoding="async">
+<span class="go">Read the case</span></a></li>
+<li style="--c:#4a25c9;--f:#ffffff;--d:280ms"><a href="/#work-levelup">
+<span class="cl">NHS</span>
+<span class="rf"><span class="was"><span class="w">Support that happens in a room<svg viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 18.1 C 70 10.8, 130 19.1, 210 17.1 S 340 13.6, 398 15.100000000000001"/></svg></span></span><strong>Support that reaches a child at home</strong></span>
+<span class="res"><b>2</b>months from first briefing to a live platform</span>
+<img src="img/levelup-social.webp" alt="" loading="lazy" decoding="async">
+<span class="go">Read the case</span></a></li>
+<li style="--c:#1d3fa8;--f:#ffffff;--d:350ms"><a href="/#work-wgc">
+<span class="cl">Westlake Global Compounds</span>
+<span class="rf"><span class="was"><span class="w">What the compound is made of<svg viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 10.4 C 70 20.4, 130 15.7, 210 18.6 S 340 20.5, 398 7.4"/></svg></span></span><strong>What the maker’s product can now do</strong></span>
+<span class="res"></span>
+<img src="img/wgc-stand.webp" alt="" loading="lazy" decoding="async">
+<span class="go">Read the case</span></a></li>
+<li style="--c:#b3121f;--f:#ffffff;--d:420ms"><a href="/#work-victorinox">
+<span class="cl">Victorinox</span>
+<span class="rf"><span class="was"><span class="w">Selling to customers<svg viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 18.6 C 70 21.1, 130 14.7, 210 19.6 S 340 15.3, 398 15.600000000000001"/></svg></span></span><strong>Serving them</strong></span>
+<span class="res"><b>50%</b>more online sales</span>
+<img src="img/victorinox-campaign.webp" alt="" loading="lazy" decoding="async">
+<span class="go">Read the case</span></a></li>
+<li style="--c:#1a5a94;--f:#ffffff;--d:490ms"><a href="/#work-ferrellgas">
+<span class="cl">Ferrellgas</span>
+<span class="rf"><span class="was"><span class="w">Turning up with the propane<svg viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 21.2 C 70 20.5, 130 11.2, 210 11.6 S 340 12.6, 398 18.2"/></svg></span></span><strong>A service people trust enough to stop checking</strong></span>
+<span class="res"></span>
+<img src="img/ferrellgas-tank.webp" alt="" loading="lazy" decoding="async">
+<span class="go">Read the case</span></a></li>
+<li style="--c:#2a4fb5;--f:#ffffff;--d:560ms"><a href="/#work-deepmind">
+<span class="cl">Google DeepMind</span>
+<span class="rf"><span class="was"><span class="w">A model that reads inscriptions<svg viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 21.6 C 70 15.2, 130 17.5, 210 13.6 S 340 16.1, 398 18.6"/></svg></span></span><strong>A partner in the work of discovery</strong></span>
+<span class="res"></span>
+<img src="img/deepmind-kv-art.webp" alt="" loading="lazy" decoding="async">
+<span class="go">Read the case</span></a></li>
+<li style="--c:#ff6a3d;--f:#0e0e0e;--d:630ms"><a href="/#work-fraud">
+<span class="cl">Verisk</span>
+<span class="rf"><span class="was"><span class="w">A store of data you connect to<svg viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 14.6 C 70 14.2, 130 17.0, 210 17.0 S 340 20.9, 398 11.6"/></svg></span></span><strong>Running the investigation</strong></span>
+<span class="res"></span>
+<img src="img/askmd-get-to-know-you.webp" alt="" loading="lazy" decoding="async">
+<span class="go">Read the case</span></a></li>
+</ol>
+<section class="more"><h2>More work</h2><ul><li><a href="/#work-unilever"><b>Building the AI studio behind 20+ Unilever brands</b><span>Unilever with NVIDIA</span></a></li><li><a href="/#work-mg"><b>Reinventing a legacy car brand for the electric age</b><span>MG Motor</span></a></li><li><a href="/#work-ee"><b>Positioning EE as the number one gaming destination</b><span>EE</span></a></li><li><a href="/#work-zipcar"><b>Making Zipcar the key to a London summer</b><span>Zipcar</span></a></li><li><a href="/#work-weekender"><b>Inspiring the world to upgrade their weekend</b><span>Avis and Mercedes-Benz</span></a></li></ul></section>
+<section class="ai"><p>When AI makes analysis cheap and abundant, <span>the advantage moves to the judgement it can’t reach.</span></p><a href="/#contact">Get in touch</a></section>
+</main>
+<script>
+(function(){var w=document.getElementById('wall');if(!('IntersectionObserver' in window)){w.classList.add('in');return}new IntersectionObserver(function(e,o){if(e[0].isIntersecting){w.classList.add('in');o.disconnect()}},{threshold:.05}).observe(w)})();
+</script></body></html>

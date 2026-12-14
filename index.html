@@ -900,7 +900,9 @@ body .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp
 body .grid .tile:nth-child(n),body .filters:has(button[data-f=all][aria-pressed=false])+.grid .tile{grid-column:span 4;margin-top:0}
 body .grid .tile.t-L:nth-child(n){grid-column:span 8}
 body .grid .tile.t-M:nth-child(n){grid-column:span 6}
-body .grid .tile.t-Sd:nth-child(n){margin-top:clamp(56px,10vw,170px)}
+body .grid .tile.t-Sd:nth-child(n){margin-top:clamp(40px,6vw,96px)}
+body .grid .tile.t-Q:nth-child(n){grid-column:span 3}
+body .grid .tile.t-Q:nth-child(n) .tc b{font-size:clamp(15px,1.2vw,17px)}
 body .grid .tile.t-L:nth-child(n) .pic{aspect-ratio:16/10}
 body .grid .tile.t-M:nth-child(n) .pic{aspect-ratio:3/2}
 body .grid .tile.t-L:nth-child(n) .tc b{font-size:clamp(20px,2vw,30px);line-height:1.15;letter-spacing:-.025em}
@@ -1062,11 +1064,12 @@ body .txt .nh{margin:0 0 .6em;font-family:var(--disp);font-weight:500;font-size:
 <div class="wrap">
 <header class="ptop"><h1 class="ph">Work</h1><p class="plede">Work across health, insurance, materials, energy, travel, automotive, sport and gaming. Each case starts with the problem as it was briefed and ends with what changed.</p></header>
 <div class="filters" role="group" aria-label="Filter work"><button type="button" data-f="all" aria-pressed="true">All work</button><button type="button" data-f="pos" aria-pressed="false">Positioning</button><button type="button" data-f="res" aria-pressed="false">Research and insight</button><button type="button" data-f="cre" aria-pressed="false">Creative strategy</button><button type="button" data-f="ai" aria-pressed="false">AI and innovation</button><button type="button" data-f="cx" aria-pressed="false">Experience and growth</button></div>
-<div class="grid"><a class="tile" href="#work-askmd" data-k="pos cre ai"><div class="pic"><img src="img/askmd-get-to-know-you.webp" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>Healthcare that takes your side</b><span>Sharecare AskMD</span></div></div></a>
-<a class="tile" href="#work-avis" data-k="pos cre cx"><div class="pic"><img src="img/avis-london.webp" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>Something new for We Try Harder to prove</b><span>Avis</span></div></div></a>
+<div class="grid"><a class="tile" href="#work-avis" data-k="pos cre cx"><div class="pic"><img src="img/avis-london.webp" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>Something new for We Try Harder to prove</b><span>Avis</span></div></div></a>
+<a class="tile" href="#work-askmd" data-k="pos cre ai"><div class="pic"><img src="img/askmd-get-to-know-you.webp" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>Healthcare that takes your side</b><span>Sharecare AskMD</span></div></div></a>
+<a class="tile" href="#work-mercedes" data-k="cx"><div class="pic"><img src="img/mercedes-race-weekend.webp" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>Inside the greatest sporting machine in the world</b><span>Mercedes-AMG Petronas F1 Team</span></div></div></a>
+<a class="tile" href="#work-victorinox" data-k="cre cx"><div class="pic"><img src="img/victorinox-campaign.webp" style="object-position:0% 50%" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>Adventure at home when the world stayed in</b><span>Victorinox</span></div></div></a>
 <a class="tile" href="#work-unilever" data-k="ai cx"><div class="pic"><img src="img/unilever-nexxus-build.webp" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>The AI studio behind 20+ Unilever brands</b><span>Unilever with NVIDIA</span></div></div></a>
 <a class="tile" href="#work-wgc" data-k="pos res cre"><div class="pic"><img src="img/wgc-stand.webp" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>Helping manufacturers get more from what they make</b><span>Westlake Global Compounds</span></div></div></a>
-<a class="tile" href="#work-mercedes" data-k="cx"><div class="pic"><img src="img/mercedes-race-weekend.webp" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>Inside the greatest sporting machine in the world</b><span>Mercedes-AMG Petronas F1 Team</span></div></div></a>
 <a class="tile" href="#work-mg" data-k="cx"><div class="pic"><img src="img/mg-devices.webp" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>A legacy car brand for the electric age</b><span>MG Motor</span></div></div></a>
 <a class="tile" href="#work-hyundai" data-k="cx ai"><div class="pic"><img src="img/hyundai-life.webp" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>The UK’s number one automotive website</b><span>Hyundai</span></div></div></a>
 <a class="tile" href="#work-levelup" data-k="cx res"><div class="pic"><img src="img/levelup-social.webp" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>Getting children ready for secondary school in lockdown</b><span>NHS</span></div></div></a>
@@ -1074,7 +1077,6 @@ body .txt .nh{margin:0 0 .6em;font-family:var(--disp);font-weight:500;font-size:
 <a class="tile" href="#work-zipcar" data-k="res cre"><div class="pic"><img src="img/zipcar-2024-ooh.webp" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>Making Zipcar the key to a London summer</b><span>Zipcar</span></div></div></a>
 <a class="tile" href="#work-ferrellgas" data-k="res"><div class="pic"><img src="img/ferrellgas-tank.webp" alt="A Ferrellgas technician at a branded propane tank in the snow" loading="lazy" decoding="async"></div><div class="tc"><div><b>Real life runs on propane</b><span>Ferrellgas</span></div></div></a>
 <a class="tile" href="#work-weekender" data-k="cre cx"><div class="pic"><img src="img/weekender-still.webp" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>Inspiring the world to upgrade their weekend</b><span>Avis and Mercedes-Benz</span></div></div></a>
-<a class="tile" href="#work-victorinox" data-k="cre cx"><div class="pic"><img src="img/victorinox-campaign.webp" style="object-position:0% 50%" alt="" loading="lazy" decoding="async"></div><div class="tc"><div><b>Adventure at home when the world stayed in</b><span>Victorinox</span></div></div></a>
 <a class="tile" href="#work-fraud" data-k="pos ai"><div class="pic type vsk"><small>Verisk · Fraud Discovery</small><span>Being right isn't the same<br>as being able to <em>act</em>.</span></div><div class="tc"><div><b>Fraud teams in command of the whole investigation</b><span>Verisk</span></div></div></a></div>
 </div></section>
 <section class="page" data-route="work-askmd" data-title="Healthcare that takes your side" hidden>
@@ -1579,7 +1581,7 @@ const tiles=[...document.querySelectorAll('.grid .tile')];
 const apply=f=>{
   btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===f)));
   tiles.forEach(t=>{t.hidden=f!=='all'&&!t.dataset.k.split(' ').includes(f);});
-  const pat=['L','Sd','S','S','S','Sd','L','M','M'];tiles.filter(t=>!t.hidden).forEach((t,i)=>{t.classList.remove('t-L','t-S','t-Sd','t-M');t.classList.add('t-'+pat[i%pat.length])});
+  const lead=['M','M','M','M'],pat=['S','Sd','S','S','Sd','S','Q','Q','Q','Q'];tiles.filter(t=>!t.hidden).forEach((t,i)=>{t.classList.remove('t-L','t-S','t-Sd','t-M','t-Q');t.classList.add('t-'+(i<4?lead[i]:pat[(i-4)%pat.length]))});
   try{sessionStorage.setItem('cs-f',f)}catch(e){}
 };
 btns.forEach(b=>b.addEventListener('click',()=>apply(b.dataset.f)));

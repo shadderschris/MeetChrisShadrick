@@ -896,13 +896,20 @@ body .ix-l span{grid-column:auto;font-size:14px;color:var(--muted);text-align:ri
 body .ix-l a:hover b{color:var(--g);transform:none}
 @media(max-width:640px){body .ix-l a{grid-template-columns:minmax(0,1fr)}body .ix-l span{text-align:left;white-space:normal}}
 /* work grid: every tile the same shape */
-body .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(36px,4vw,64px) clamp(18px,2vw,32px);align-items:start}
-body .grid .tile:nth-child(n),body .filters:has(button[data-f=all][aria-pressed=false])+.grid .tile{grid-column:auto;margin-top:0}
+body .grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(44px,5.5vw,96px) clamp(18px,2vw,32px);align-items:start}
+body .grid .tile:nth-child(n),body .filters:has(button[data-f=all][aria-pressed=false])+.grid .tile{grid-column:span 4;margin-top:0}
+body .grid .tile.t-L:nth-child(n){grid-column:span 8}
+body .grid .tile.t-M:nth-child(n){grid-column:span 6}
+body .grid .tile.t-Sd:nth-child(n){margin-top:clamp(56px,10vw,170px)}
+body .grid .tile.t-L:nth-child(n) .pic{aspect-ratio:16/10}
+body .grid .tile.t-M:nth-child(n) .pic{aspect-ratio:3/2}
+body .grid .tile.t-L:nth-child(n) .tc b{font-size:clamp(20px,2vw,30px);line-height:1.15;letter-spacing:-.025em}
+body .grid .tile.t-M:nth-child(n) .tc b{font-size:clamp(18px,1.6vw,24px)}
 body .grid .tile:nth-child(n) .pic,body .grid .tile:nth-child(n) .pic:not(.type){aspect-ratio:4/3;overflow:hidden;background:var(--soft)}
 body .grid .tile:nth-child(n) .pic img{width:100%;height:100%;object-fit:cover;aspect-ratio:auto}
 body .grid .tile:nth-child(n) .tc b{font-family:var(--disp);font-size:clamp(17px,1.4vw,20px);line-height:1.25;font-weight:500;letter-spacing:-.018em}
 body .grid .tile:nth-child(n) .tc span{font-size:14px}
-@media(max-width:900px){body .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){body .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 18px}body .grid .tile:nth-child(n),body .grid .tile.t-L:nth-child(n),body .grid .tile.t-M:nth-child(n){grid-column:auto;margin-top:0}body .grid .tile:nth-child(n) .pic{aspect-ratio:4/3!important}}
 @media(max-width:560px){body .grid{grid-template-columns:minmax(0,1fr)}}
 body .ctop .ctitle,body [data-route] .ctop .ctitle{font-size:clamp(30px,3.9vw,58px);line-height:1.06;letter-spacing:-.035em;max-width:20ch}
 body .page[data-route^=work-]>.chero{width:min(1180px,92vw);max-height:none;margin:clamp(8px,2vw,28px) auto 0;order:-1!important}
@@ -1572,11 +1579,12 @@ const tiles=[...document.querySelectorAll('.grid .tile')];
 const apply=f=>{
   btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===f)));
   tiles.forEach(t=>{t.hidden=f!=='all'&&!t.dataset.k.split(' ').includes(f);});
+  const pat=['L','Sd','S','S','S','Sd','L','M','M'];tiles.filter(t=>!t.hidden).forEach((t,i)=>{t.classList.remove('t-L','t-S','t-Sd','t-M');t.classList.add('t-'+pat[i%pat.length])});
   try{sessionStorage.setItem('cs-f',f)}catch(e){}
 };
 btns.forEach(b=>b.addEventListener('click',()=>apply(b.dataset.f)));
 let saved='all';try{saved=sessionStorage.getItem('cs-f')||'all'}catch(e){}
-if(saved!=='all')apply(saved);
+apply(saved);
 }
 
 </script>

@@ -820,6 +820,11 @@ nav a,.kind,.lab,.meta dt,.meta dd,.rl dd,.cap,.note,figcaption,.filters button,
 .beh span+span{color:var(--ink)}
 .beh .bh span{font-size:13px;color:var(--muted)}
 @media(max-width:700px){.beh>div{grid-template-columns:minmax(0,1fr);gap:6px}.beh .bh{display:none}}
+.cv-plate{aspect-ratio:16/10}
+.cv-plate img,.cv-plate:hover img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;opacity:0;transform:none;transition:opacity .45s var(--e)}
+.cv-plate img.on{opacity:1}
+.cv-cap{min-height:0;z-index:1}
+.cv-lines a:hover b,.cv-lines a.on b{transform:none}
 </style>
 </head>
 <body>
@@ -834,12 +839,12 @@ nav a,.kind,.lab,.meta dt,.meta dd,.rl dd,.cap,.note,figcaption,.filters button,
  <div class="cv-top"><span>Brand, behaviour, business and innovation strategy</span><span>London</span></div>
  <h1 class="cv-name"><span>Chris</span><span>Shadrick</span></h1>
  <div class="cv-body">
-  <a class="cv-plate" id="cvp" href="#work-askmd"><img src="img/askmd-get-to-know-you.webp" alt="Sharecare AskMD campaign: Get to know you" decoding="async" fetchpriority="high"><span class="cv-cap"><i>01</i><b>Healthcare that takes your side</b><em>Sharecare AskMD</em></span></a>
+  <a class="cv-plate" id="cvp" href="#work-askmd"><img class="on" src="img/askmd-get-to-know-you.webp" alt="Sharecare AskMD campaign: Get to know you" style="object-position:50% 40%" decoding="async" fetchpriority="high"><img src="img/avis-london.webp" alt="Avis campaign on the London Underground" style="object-position:35% 30%" decoding="async"><img src="img/unilever-generate.webp" alt="Dove product scene generated in the AI studio" style="object-position:50% 50%" decoding="async"><img src="img/deepmind-kv-art.webp" alt="Aeneas key visual for Google DeepMind" style="object-position:50% 45%" decoding="async"><span class="cv-cap"><i>01</i><b>Healthcare that takes your side</b><em>Sharecare AskMD</em></span></a>
   <ol class="cv-lines" aria-label="Featured work">
    <li><a class="on" href="#work-askmd" data-n="01" data-t="Healthcare that takes your side" data-b="Sharecare AskMD" data-img="img/askmd-get-to-know-you.webp" data-alt="Sharecare AskMD campaign: Get to know you"><i>01</i><b>Healthcare that takes your side</b><em>Sharecare AskMD</em></a></li>
    <li><a href="#work-avis" data-n="02" data-t="Giving We Try Harder something new to prove" data-b="Avis" data-img="img/avis-london.webp" data-alt="Avis campaign on the London Underground"><i>02</i><b>Giving We Try Harder something new to prove</b><em>Avis</em></a></li>
    <li><a href="#work-unilever" data-n="03" data-t="Building the AI studio behind 20+ Unilever brands" data-b="Unilever with NVIDIA" data-img="img/unilever-generate.webp" data-alt="Dove product scene generated in the AI studio"><i>03</i><b>Building the AI studio behind 20+ Unilever brands</b><em>Unilever with NVIDIA</em></a></li>
-   <li><a href="#work-deepmind" data-n="04" data-t="Bringing the ancient world into context" data-b="Google DeepMind" data-img="img/deepmind-kv-art.webp" data-alt="Aeneas key visual"><i>04</i><b>Bringing the ancient world into context</b><em>Google DeepMind</em></a></li>
+   <li><a href="#work-deepmind" data-n="04" data-t="Bringing the ancient world into context" data-b="Google DeepMind" data-img="img/deepmind-kv-art.webp" data-alt="Aeneas key visual for Google DeepMind"><i>04</i><b>Bringing the ancient world into context</b><em>Google DeepMind</em></a></li>
   </ol>
   <div class="cv-note"><p>When AI makes information and analysis cheap and abundant, the advantage moves to the judgement and original thinking it can't reach. That's the work I do.</p></div>
   <div class="cv-stand">
@@ -1535,8 +1540,8 @@ async function play(){const id=++run;
  document.getElementById('def').classList.add('s-on');cap.classList.add('s-on');}
 (function(){document.querySelectorAll('.gal .half').forEach(g=>{const i=g.querySelector('img');if(!i)return;const w=+i.getAttribute('width'),h=+i.getAttribute('height');if(w&&h)g.style.flexGrow=(w/h).toFixed(3)})})();
 (function(){const L=[...document.querySelectorAll('.ix-l a')];L.forEach((a,i)=>{const pg=document.querySelector('.page[data-route="'+a.getAttribute('href').slice(1)+'"]');if(!pg)return;const n=L[(i+1)%L.length],nx=pg.querySelector('a.next');if(!nx)return;nx.setAttribute('href',n.getAttribute('href'));nx.querySelector('b').textContent=n.querySelector('b').textContent;nx.querySelector('em').textContent=n.querySelector('span').textContent})})();
-(function(){const p=document.getElementById('cvp');if(!p)return;const im=p.querySelector('img'),n=p.querySelector('i'),t=p.querySelector('b'),c=p.querySelector('em'),ls=[...document.querySelectorAll('.cv-lines a')];
-ls.forEach(a=>{const on=()=>{if(im.getAttribute('src')!==a.dataset.img){im.src=a.dataset.img;im.alt=a.dataset.alt}n.textContent=a.dataset.n;t.textContent=a.dataset.t;c.textContent=a.dataset.b;p.setAttribute('href',a.getAttribute('href'));ls.forEach(x=>x.classList.toggle('on',x===a))};a.addEventListener('mouseenter',on);a.addEventListener('focus',on)})})();
+(function(){const p=document.getElementById('cvp');if(!p)return;const ims=[...p.querySelectorAll('img')],n=p.querySelector('i'),t=p.querySelector('b'),c=p.querySelector('em'),ls=[...document.querySelectorAll('.cv-lines a')];
+ls.forEach(a=>{const on=()=>{ims.forEach(m=>m.classList.toggle('on',m.getAttribute('src')===a.dataset.img));n.textContent=a.dataset.n;t.textContent=a.dataset.t;c.textContent=a.dataset.b;p.setAttribute('href',a.getAttribute('href'));ls.forEach(x=>x.classList.toggle('on',x===a))};a.addEventListener('mouseenter',on);a.addEventListener('focus',on)})})();
 
 
 function count(el){const n=+el.dataset.n,s=el.dataset.s;if(RM||!n)return;const t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1400),v=Math.round(n*(1-Math.pow(1-k,3)));el.textContent=v+s;if(k<1)requestAnimationFrame(f)})(t0)}

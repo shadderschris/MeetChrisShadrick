@@ -1157,6 +1157,75 @@ body .contact .fbig a,body footer.site .fbig a{font-style:italic}
 .m5g .v-card{min-height:240px}
 }
 @media(max-width:520px){body header.site .nr{display:none}body header.site .name{font-size:26px}}
+/* v6: strike-through device */
+.h5{border-bottom:0}
+.sx{background:#1D1B19;color:#d9d4c9;padding:clamp(48px,6.5vw,96px) 0 0;margin-bottom:clamp(72px,10vw,150px)}
+.sx-g{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,88px);align-items:start}
+.sx-l{padding-bottom:clamp(48px,6.5vw,96px)}
+.sx .v-eye{color:var(--blush)}
+.sx-tabs{display:flex;flex-wrap:wrap;gap:6px clamp(18px,2.2vw,32px);margin:clamp(22px,2.8vw,38px) 0 clamp(30px,4vw,56px);border-top:1px solid rgba(245,242,235,.22)}
+.sx-tabs button{appearance:none;background:none;border:0;border-top:2px solid transparent;margin-top:-1px;padding:14px 0 6px;font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:#a59f94;cursor:pointer;position:relative}
+.sx-tabs button:hover{color:#fff}
+.sx-tabs button[aria-selected=true]{color:#fff}
+.sx-tabs button::before{content:"";position:absolute;left:0;top:-2px;height:2px;width:0;background:var(--blush)}
+.sx-tabs button[aria-selected=true]::before{width:100%}
+.sx.auto .sx-tabs button[aria-selected=true]::before{animation:sxbar var(--sxd,7s) linear both}
+.sx.auto.hold .sx-tabs button[aria-selected=true]::before{animation-play-state:paused}
+@keyframes sxbar{from{width:0}to{width:100%}}
+.sx-tabs button:focus-visible{outline:2px solid var(--blush);outline-offset:4px}
+.sx-ps{display:grid}
+.sx-p{grid-area:1/1;display:block!important;visibility:hidden}
+.sx-p.on{visibility:visible}
+.sx-k{margin:0 0 10px;font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:#a59f94}
+.sx-c{margin:0 0 clamp(24px,3vw,40px);font-family:var(--disp);font-size:clamp(26px,3vw,42px);line-height:1.1;color:#a59f94;opacity:0}
+.sx-c s,.swl s{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 56%/0 2px no-repeat}
+.sx-c s{background-image:linear-gradient(var(--blush),var(--blush))}
+.sx-p .sx-k+.sx-c+.sx-k,.sx-d,.sx-p .v-act{opacity:0;transform:translateY(14px)}
+.sx-d{margin:0;font-family:var(--disp);font-size:clamp(32px,4.1vw,58px);line-height:1.04;letter-spacing:-.012em;color:#fff;max-width:15em;text-wrap:balance}
+.sx-p .v-act{color:var(--blush);margin-top:clamp(24px,3vw,40px)}
+.sx-p.on .sx-c{opacity:1;transition:opacity .45s ease}
+.sx-p.on .sx-c s{background-size:100% 2px;transition:background-size .7s cubic-bezier(.5,0,.2,1) .55s}
+.sx-p.on .sx-k+.sx-c+.sx-k,.sx-p.on .sx-d,.sx-p.on .v-act{opacity:1;transform:none;transition:opacity .6s ease 1.15s,transform .7s cubic-bezier(.2,.7,.2,1) 1.15s}
+.sx-p.on .v-act{transition-delay:1.5s}
+.sx-r{position:relative;aspect-ratio:4/5;overflow:hidden;background:#111;margin-bottom:calc(-1*clamp(36px,5vw,76px));box-shadow:0 30px 60px -24px rgba(0,0,0,.55);align-self:end}
+.sx-r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .8s ease,transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.sx-r img.on{opacity:1;transform:none}
+@media(max-width:860px){
+.sx{padding-bottom:clamp(40px,8vw,64px);margin-bottom:clamp(48px,9vw,80px)}
+.sx-g{grid-template-columns:minmax(0,1fr);gap:0}
+.sx-l{display:contents}
+.sx .v-eye{order:1}.sx-tabs{order:2;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-bottom:22px;gap:0 22px}.sx-tabs::-webkit-scrollbar{display:none}.sx-tabs button{flex:none}
+.sx-r{order:3;aspect-ratio:4/3;margin:0 0 26px;box-shadow:none}
+.sx-ps{order:4}
+}
+/* work rows */
+.v-ix a.hasp.sw .tp,.v-ix a.hasp.sw i{grid-row:1/4}
+.v-ix a.hasp.sw b{align-self:center}
+.swl{grid-column:2;display:block;margin-top:12px;font-size:17px;line-height:1.45;max-width:46em;align-self:start}
+.swl s{display:inline;color:var(--muted)}
+.swl ins{display:block;margin-top:2px;text-decoration:none;color:var(--ink);font-weight:500;opacity:0;transform:translateY(6px)}
+li.in .swl s{background-size:100% 2px;transition:background-size .6s cubic-bezier(.5,0,.2,1) .15s}
+.swl s{background-image:linear-gradient(var(--rust),var(--rust));background-size:0 2px}
+li.in .swl ins{opacity:1;transform:none;transition:opacity .5s ease .7s,transform .5s ease .7s}
+@media(hover:hover) and (min-width:960px){
+.v-ix li{position:relative}
+.v-ix a.hasp{--tw:clamp(96px,13vw,176px)}
+.v-ix a.hasp .tp{transform-origin:left center;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease;position:relative;z-index:1}
+.v-ix a.hasp span:not(.tp),.v-ix a.hasp b,.v-ix a.hasp .swl{transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.v-ix li:hover{z-index:3}
+.v-ix a.hasp:hover .tp{transform:scale(1.55);box-shadow:0 22px 44px -18px rgba(29,27,25,.5)}
+.v-ix a.hasp:hover span:not(.tp),.v-ix a.hasp:hover b,.v-ix a.hasp:hover .swl{transform:translateX(calc(var(--tw)*.55))}
+}
+/* case pages */
+.sxc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,64px);padding:clamp(22px,3vw,36px) 0;margin:clamp(8px,1.5vw,20px) 0 clamp(28px,4vw,52px);border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.sxc h2{margin:0 0 10px;font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.sxc p{margin:0;font-family:var(--disp);font-size:clamp(24px,2.7vw,36px);line-height:1.1;color:var(--ink);text-wrap:balance}
+.sxc s{color:var(--muted);text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:var(--ac,var(--rust))}
+.v-top .sxc{border-color:rgba(255,255,255,.45);margin:clamp(32px,5vw,64px) 0 0;padding-bottom:0;border-bottom:0}
+.v-top .sxc h2{color:rgba(255,255,255,.8)}.v-top .sxc p{color:#fff}.v-top .sxc s{color:rgba(255,255,255,.72);text-decoration-color:#fff}
+@media(max-width:640px){.sxc{grid-template-columns:minmax(0,1fr)}.swl{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.sx-p *,.sx-r img,.swl *,.v-ix a.hasp *{transition:none!important;animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -1177,20 +1246,23 @@ body .contact .fbig a,body footer.site .fbig a{font-style:italic}
 <a class="v-act" href="#contact">Get in touch&nbsp;↗</a></div>
 </div>
 </header>
+</div>
+<section class="sx" aria-labelledby="sxh"><div class="wrap sx-g">
+<div class="sx-l"><p class="v-eye" id="sxh">A different way to compete</p>
+<div class="sx-tabs" role="tablist" aria-label="Clients"><button type="button" role="tab" aria-selected="true" aria-controls="sxp0" id="sxt0">Avis</button><button type="button" role="tab" aria-selected="false" aria-controls="sxp1" id="sxt1" tabindex="-1">AskMD</button><button type="button" role="tab" aria-selected="false" aria-controls="sxp2" id="sxt2" tabindex="-1">Mercedes F1</button><button type="button" role="tab" aria-selected="false" aria-controls="sxp3" id="sxt3" tabindex="-1">Victorinox</button><button type="button" role="tab" aria-selected="false" aria-controls="sxp4" id="sxt4" tabindex="-1">Westlake</button></div>
+<div class="sx-ps"><div class="sx-p on" role="tabpanel" id="sxp0" aria-labelledby="sxt0"><p class="sx-k">Conventional thinking</p><p class="sx-c"><s>Making car hire more appealing</s></p><p class="sx-k">Strategic discovery</p><p class="sx-d">Acknowledging the industry’s shortcomings as a means of earning customer trust</p><a class="v-act" href="#work-avis">Read the Avis case&nbsp;↗</a></div><div class="sx-p" role="tabpanel" id="sxp1" aria-labelledby="sxt1" hidden><p class="sx-k">Conventional thinking</p><p class="sx-c"><s>Better answers to health questions</s></p><p class="sx-k">Strategic discovery</p><p class="sx-d">As medical information becomes freely available through AI, knowing what to do with it becomes more valuable</p><a class="v-act" href="#work-askmd">Read the AskMD case&nbsp;↗</a></div><div class="sx-p" role="tabpanel" id="sxp2" aria-labelledby="sxt2" hidden><p class="sx-k">Conventional thinking</p><p class="sx-c"><s>The spectacle of race day</s></p><p class="sx-k">Strategic discovery</p><p class="sx-d">The largely inaccessible world of Formula 1 between races</p><a class="v-act" href="#work-mercedes">Read the Mercedes-AMG Petronas F1 case&nbsp;↗</a></div><div class="sx-p" role="tabpanel" id="sxp3" aria-labelledby="sxt3" hidden><p class="sx-k">Conventional thinking</p><p class="sx-c"><s>Equipping people for outdoor adventure</s></p><p class="sx-k">Strategic discovery</p><p class="sx-d">Finding new uses for the brand’s ingenuity when everyday life moved indoors</p><a class="v-act" href="#work-victorinox">Read the Victorinox case&nbsp;↗</a></div><div class="sx-p" role="tabpanel" id="sxp4" aria-labelledby="sxt4" hidden><p class="sx-k">Conventional thinking</p><p class="sx-c"><s>The performance of the material</s></p><p class="sx-k">Strategic discovery</p><p class="sx-d">The commercial possibilities a material opens up for the manufacturer’s own product</p><a class="v-act" href="#work-wgc">Read the Westlake Global Compounds case&nbsp;↗</a></div></div></div>
+<div class="sx-r" aria-hidden="true"><img class="on" src="img/avis-london.webp" style="object-position:35% 30%" alt="" decoding="async" fetchpriority="high"><img class="" src="img/askmd-get-to-know-you.webp" style="object-position:50% 50%" alt="" decoding="async" loading="lazy"><img class="" src="img/mercedes-race-weekend.webp" style="object-position:60% 50%" alt="" decoding="async" loading="lazy"><img class="" src="img/victorinox-yoga.webp" style="object-position:50% 50%" alt="" decoding="async" loading="lazy"><img class="" src="img/wgc-stand.webp" style="object-position:50% 50%" alt="" decoding="async" loading="lazy"></div>
+</div></section>
+<div class="wrap">
 <section aria-labelledby="selh">
 <div class="v-selh"><h2 id="selh">Selected work</h2><a href="#work">All work&nbsp;→</a></div>
 <div class="m5g">
-<a class="m5 lead5" href="#work-avis"><span class="pic"><img src="img/avis-london.webp" style="object-position:35% 30%" alt="Avis campaign on the London Underground" decoding="async" fetchpriority="high"></span><span class="cap"><span class="v-eye">Avis<i>/</i>Creative strategy</span><b>Something new for We Try Harder to prove</b></span></a>
+<a class="m5 lead5" href="#work-ferrellgas"><span class="pic"><img src="img/ferrellgas-tank.webp" alt="" loading="lazy" decoding="async"></span><span class="cap"><span class="v-eye">Ferrellgas<i>/</i>Research and insight</span><b>Real life runs on propane</b></span></a>
 <a class="v-card" href="#work-fraud"><span class="v-eye">Verisk<i>/</i>Product positioning</span><b>The obvious word was confidence, and I argued against it</b><span class="ar" aria-hidden="true">↗</span></a>
-<a class="m5 " href="#work-askmd"><span class="pic"><img src="img/askmd-get-to-know-you.webp" alt="" loading="lazy" decoding="async"></span><span class="v-eye">Sharecare AskMD<i>/</i>Positioning</span><b>Healthcare that takes your side</b></a><a class="m5 " href="#work-mercedes"><span class="pic"><img src="img/mercedes-race-weekend.webp" alt="" loading="lazy" decoding="async"></span><span class="v-eye">Mercedes-AMG Petronas F1<i>/</i>Experience</span><b>Inside the greatest sporting machine in the world</b></a><a class="m5 " href="#work-victorinox"><span class="pic"><img src="img/victorinox-campaign.webp" style="object-position:0% 50%" alt="" loading="lazy" decoding="async"></span><span class="v-eye">Victorinox<i>/</i>Creative strategy</span><b>An outdoor brand for a world stuck indoors</b></a>
+<a class="m5" href="#work-unilever"><span class="pic"><img src="img/unilever-nexxus-build.webp" alt="" loading="lazy" decoding="async"></span><span class="v-eye">Unilever with NVIDIA<i>/</i>AI and innovation</span><b>The AI studio behind 20+ Unilever brands</b></a><a class="m5" href="#work-levelup"><span class="pic"><img src="img/levelup-social.webp" alt="" loading="lazy" decoding="async"></span><span class="v-eye">NHS<i>/</i>Experience and growth</span><b>Getting children ready for secondary school in lockdown</b></a><a class="m5" href="#work-hyundai"><span class="pic"><img src="img/hyundai-life.webp" alt="" loading="lazy" decoding="async"></span><span class="v-eye">Hyundai<i>/</i>Experience and growth</span><b>The UK’s number one automotive website</b></a>
 </div>
 </section>
 </div>
-<section class="d5" aria-labelledby="d5h"><div class="wrap">
-<p class="v-eye">A different way to compete</p>
-<h2 id="d5h">Finding strategic opportunities in what the market had <em>overlooked</em></h2>
-<div class="pattern"><div class="ph2"><span>Client</span><span>Conventional thinking</span><span>Strategic discovery</span></div><a class="pr" href="#work-askmd"><b>AskMD</b><span class="g1">Better answers to health questions</span><span class="g2">As medical information becomes freely available through AI, knowing what to do with it becomes more valuable</span></a><a class="pr" href="#work-wgc"><b>Westlake Global Compounds</b><span class="g1">The performance of the material</span><span class="g2">The commercial possibilities a material opens up for the manufacturer’s own product</span></a><a class="pr" href="#work-avis"><b>Avis</b><span class="g1">Making car hire more appealing</span><span class="g2">Acknowledging the industry’s shortcomings as a means of earning customer trust</span></a><a class="pr" href="#work-mercedes"><b>Mercedes-AMG Petronas F1</b><span class="g1">The spectacle of race day</span><span class="g2">The largely inaccessible world of Formula 1 between races</span></a><a class="pr" href="#work-victorinox"><b>Victorinox</b><span class="g1">Equipping people for outdoor adventure</span><span class="g2">Finding new uses for the brand’s ingenuity when everyday life moved indoors</span></a></div>
-</div></section>
 <div class="wrap">
 <section aria-labelledby="thh">
 <div class="v-selh" style="margin-top:clamp(40px,6vw,88px)"><h2 id="thh">Thinking</h2><a href="#thinking">All thinking&nbsp;→</a></div>
@@ -1255,7 +1327,7 @@ body .contact .fbig a,body footer.site .fbig a{font-style:italic}
 <div class="wrap">
 <header class="v-workh"><h1>Work</h1></header>
 <h2 class="v-grp">Selected projects</h2>
-<ol class="v-ix" id="ix"><li><a class="hasp" href="#work-fraud"><span class="tp" style="background:#090909"><img src="img/verisk-act.webp" style="object-fit:contain" alt="" loading="lazy" decoding="async"></span><span>Verisk</span><b>The obvious word was confidence, and I argued against it</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-avis"><span class="tp"><img src="img/avis-london.webp" alt="" loading="lazy" decoding="async"></span><span>Avis</span><b>Something new for We Try Harder to prove</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-ferrellgas"><span class="tp"><img src="img/ferrellgas-tank.webp" alt="" loading="lazy" decoding="async"></span><span>Ferrellgas</span><b>Real life runs on propane</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-wgc"><span class="tp"><img src="img/wgc-stand.webp" alt="" loading="lazy" decoding="async"></span><span>Westlake</span><b>Helping manufacturers get more from what they make</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-askmd"><span class="tp"><img src="img/askmd-get-to-know-you.webp" alt="" loading="lazy" decoding="async"></span><span>Sharecare AskMD</span><b>Healthcare that takes your side</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-unilever"><span class="tp"><img src="img/unilever-nexxus-build.webp" alt="" loading="lazy" decoding="async"></span><span>Unilever with NVIDIA</span><b>The AI studio behind 20+ Unilever brands</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-levelup"><span class="tp"><img src="img/levelup-social.webp" alt="" loading="lazy" decoding="async"></span><span>NHS</span><b>Getting children ready for secondary school in lockdown</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-victorinox"><span class="tp"><img src="img/victorinox-campaign.webp" style="object-position:0% 50%" alt="" loading="lazy" decoding="async"></span><span>Victorinox</span><b>An outdoor brand for a world stuck indoors</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-mercedes"><span class="tp"><img src="img/mercedes-race-weekend.webp" alt="" loading="lazy" decoding="async"></span><span>Mercedes-AMG Petronas F1 Team</span><b>Inside the greatest sporting machine in the world</b><i aria-hidden="true">↗</i></a></li></ol>
+<ol class="v-ix" id="ix"><li><a class="hasp" href="#work-fraud"><span class="tp" style="background:#090909"><img src="img/verisk-act.webp" style="object-fit:contain" alt="" loading="lazy" decoding="async"></span><span>Verisk</span><b>The obvious word was confidence, and I argued against it</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp sw" href="#work-avis"><span class="tp"><img src="img/avis-london.webp" alt="" loading="lazy" decoding="async"></span><span>Avis</span><b>Something new for We Try Harder to prove</b><small class="swl"><s>Making car hire more appealing</s><ins>Acknowledging the industry’s shortcomings as a means of earning customer trust</ins></small><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-ferrellgas"><span class="tp"><img src="img/ferrellgas-tank.webp" alt="" loading="lazy" decoding="async"></span><span>Ferrellgas</span><b>Real life runs on propane</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp sw" href="#work-wgc"><span class="tp"><img src="img/wgc-stand.webp" alt="" loading="lazy" decoding="async"></span><span>Westlake</span><b>Helping manufacturers get more from what they make</b><small class="swl"><s>The performance of the material</s><ins>The commercial possibilities a material opens up for the manufacturer’s own product</ins></small><i aria-hidden="true">↗</i></a></li><li><a class="hasp sw" href="#work-askmd"><span class="tp"><img src="img/askmd-get-to-know-you.webp" alt="" loading="lazy" decoding="async"></span><span>Sharecare AskMD</span><b>Healthcare that takes your side</b><small class="swl"><s>Better answers to health questions</s><ins>As medical information becomes freely available through AI, knowing what to do with it becomes more valuable</ins></small><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-unilever"><span class="tp"><img src="img/unilever-nexxus-build.webp" alt="" loading="lazy" decoding="async"></span><span>Unilever with NVIDIA</span><b>The AI studio behind 20+ Unilever brands</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-levelup"><span class="tp"><img src="img/levelup-social.webp" alt="" loading="lazy" decoding="async"></span><span>NHS</span><b>Getting children ready for secondary school in lockdown</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp sw" href="#work-victorinox"><span class="tp"><img src="img/victorinox-campaign.webp" style="object-position:0% 50%" alt="" loading="lazy" decoding="async"></span><span>Victorinox</span><b>An outdoor brand for a world stuck indoors</b><small class="swl"><s>Equipping people for outdoor adventure</s><ins>Finding new uses for the brand’s ingenuity when everyday life moved indoors</ins></small><i aria-hidden="true">↗</i></a></li><li><a class="hasp sw" href="#work-mercedes"><span class="tp"><img src="img/mercedes-race-weekend.webp" alt="" loading="lazy" decoding="async"></span><span>Mercedes-AMG Petronas F1 Team</span><b>Inside the greatest sporting machine in the world</b><small class="swl"><s>The spectacle of race day</s><ins>The largely inaccessible world of Formula 1 between races</ins></small><i aria-hidden="true">↗</i></a></li></ol>
 <h2 class="v-grp">More projects</h2>
 <ol class="v-ix" id="ix2"><li><a class="hasp" href="#work-zipcar"><span class="tp"><img src="img/zipcar-2024-ooh.webp" alt="" loading="lazy" decoding="async"></span><span>Zipcar</span><b>Making Zipcar the key to a London summer</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-weekender"><span class="tp"><img src="img/weekender-still.webp" alt="" loading="lazy" decoding="async"></span><span>Avis and Mercedes-Benz</span><b>Inspiring the world to upgrade their weekend</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-hyundai"><span class="tp"><img src="img/hyundai-life.webp" alt="" loading="lazy" decoding="async"></span><span>Hyundai</span><b>The UK’s number one automotive website</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-mg"><span class="tp"><img src="img/mg-devices.webp" alt="" loading="lazy" decoding="async"></span><span>MG Motor</span><b>A legacy car brand for the electric age</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-ee"><span class="tp"><img src="img/ee-48sheet.webp" alt="" loading="lazy" decoding="async"></span><span>EE</span><b>EE, the new destination for gaming</b><i aria-hidden="true">↗</i></a></li></ol>
 </div>
@@ -1263,6 +1335,7 @@ body .contact .fbig a,body footer.site .fbig a{font-style:italic}
 <section class="page" data-route="work-askmd" data-title="Healthcare that takes your side" hidden>
 <header class="ctop wrap"><a class="back" href="#work">All work</a><p class="kind">Positioning, Creative strategy, AI and innovation</p>
 <h1 class="ctitle">Healthcare that takes your side</h1><p class="csum">Positioning a health AI as the one place that takes your side, against ChatGPT, Google and Amazon.</p></header>
+<div class="wrap"><div class="sxc"><div><h2>Conventional thinking</h2><p><s>Better answers to health questions</s></p></div><div><h2>Strategic discovery</h2><p>As medical information becomes freely available through AI, knowing what to do with it becomes more valuable</p></div></div></div>
 <div class="chero"><img decoding="async" loading="lazy" src="img/askmd-probably-nothing.webp" alt="" fetchpriority="high"></div>
 <div class="wrap"><dl class="meta"><div><dt>Client</dt><dd>Sharecare</dd></div><div><dt>Work</dt><dd>Positioning, brand house, brand behaviours, creative brief</dd></div><div><dt>My role</dt><dd>Strategy lead</dd></div></dl>
 <div class="results"><h3 class="lab">Results</h3><dl class="rl"><div><dt>75m</dt><dd>users it is being rolled out to</dd></div></dl></div>
@@ -1294,6 +1367,7 @@ body .contact .fbig a,body footer.site .fbig a{font-style:italic}
 <section class="page" data-route="work-wgc" data-title="Helping manufacturers get more from what they make" hidden>
 <header class="ctop wrap"><a class="back" href="#work">All work</a><p class="kind">Brand strategy, Positioning, Research and insight</p>
 <h1 class="ctitle">Helping manufacturers get more from what they make</h1><p class="csum">A masterbrand strategy built on how manufacturers improve their products.</p></header>
+<div class="wrap"><div class="sxc"><div><h2>Conventional thinking</h2><p><s>The performance of the material</s></p></div><div><h2>Strategic discovery</h2><p>The commercial possibilities a material opens up for the manufacturer’s own product</p></div></div></div>
 <div class="chero"><img decoding="async" loading="lazy" src="img/wgc-stand.webp" alt="The Westlake Global Compounds trade stand" fetchpriority="high"></div>
 <div class="wrap"><dl class="meta"><div><dt>Client</dt><dd>Westlake Global Compounds, part of Westlake Corporation</dd></div><div><dt>Work</dt><dd>Masterbrand strategy, brand positioning, creative brief</dd></div><div><dt>Sectors</dt><dd>Healthcare, automotive, building and infrastructure, consumer goods</dd></div><div><dt>My role</dt><dd>Strategy lead</dd></div></dl>
 <div class="results"><h3 class="lab">The groundwork</h3><dl class="rl"><div><dt>15</dt><dd>stakeholder interviews with teams around the world</dd></div><div><dt>150+</dt><dd>reports and studies analysed</dd></div><div><dt>15</dt><dd>competitors reviewed</dd></div></dl></div>
@@ -1367,6 +1441,7 @@ body .contact .fbig a,body footer.site .fbig a{font-style:italic}
 <a class="back" href="#work">All work</a>
 <p class="v-eye"><span>Avis<i>/</i>Journey to Better</span><span>Work<i>/</i>Comms strategy, behavioural insight, media strategy</span></p>
 <h1>Something new for We Try Harder to prove</h1>
+<div class="sxc"><div><h2>Conventional thinking</h2><p><s>Making car hire more appealing</s></p></div><div><h2>Strategic discovery</h2><p>Acknowledging the industry’s shortcomings as a means of earning customer trust</p></div></div>
 </div></div>
 <div class="wrap">
 <article class="cbody">
@@ -1487,6 +1562,7 @@ body .contact .fbig a,body footer.site .fbig a{font-style:italic}
 <section class="page" data-route="work-mercedes" data-title="Inside the greatest sporting machine in the world" hidden>
 <header class="ctop wrap"><a class="back" href="#work">All work</a><p class="kind">Experience and growth</p>
 <h1 class="ctitle">Inside the greatest sporting machine in the world</h1><p class="csum">A fan strategy and digital hub built for the days when there’s no race on.</p></header>
+<div class="wrap"><div class="sxc"><div><h2>Conventional thinking</h2><p><s>The spectacle of race day</s></p></div><div><h2>Strategic discovery</h2><p>The largely inaccessible world of Formula 1 between races</p></div></div></div>
 <div class="chero"><img decoding="async" loading="lazy" src="img/mercedes-race-weekend.webp" alt="" fetchpriority="high"></div>
 <div class="wrap"><dl class="meta"><div><dt>Client</dt><dd>Mercedes-AMG Petronas F1 Team</dd></div><div><dt>Work</dt><dd>Audience research, behavioural strategy, UX and digital experience, headless replatform</dd></div><div><dt>My role</dt><dd>Strategic lead, from pitch to final delivery</dd></div></dl>
 <div class="results"><h3 class="lab">Results</h3><dl class="rl"><div><dt>87%</dt><dd>higher fan engagement</dd></div><div><dt>22%</dt><dd>more views on non-race days</dd></div></dl></div>
@@ -1657,6 +1733,7 @@ body .contact .fbig a,body footer.site .fbig a{font-style:italic}
 <section class="page" data-route="work-victorinox" data-title="An outdoor brand for a world stuck indoors" hidden>
 <header class="ctop wrap"><a class="back" href="#work">All work</a><p class="kind">Creative strategy, Experience and growth</p>
 <h1 class="ctitle">An outdoor brand for a world stuck indoors</h1><p class="csum">How a family-owned Swiss company found a useful role for itself in lockdown.</p></header>
+<div class="wrap"><div class="sxc"><div><h2>Conventional thinking</h2><p><s>Equipping people for outdoor adventure</s></p></div><div><h2>Strategic discovery</h2><p>Finding new uses for the brand’s ingenuity when everyday life moved indoors</p></div></div></div>
 <div class="chero"><img decoding="async" loading="lazy" src="img/victorinox-yoga.webp" alt="A person watching a Victorinox exercise session on a phone" fetchpriority="high"></div>
 <div class="wrap"><dl class="meta"><div><dt>Client</dt><dd>Victorinox</dd></div><div><dt>Work</dt><dd>Creative strategy, campaign idea, content strategy, digital hub</dd></div><div><dt>Channels</dt><dd>Instagram Live, social, email, creators, staff content, digital hub</dd></div><div><dt>Turnaround</dt><dd>One week from briefing to launch</dd></div></dl>
 <div class="results"><h3 class="lab">Results</h3><dl class="rl"><div><dt>50%</dt><dd>more online sales</dd></div><div><dt>35%</dt><dd>rise in brand engagement</dd></div><div><dt>70%</dt><dd>email open rate</dd></div></dl></div>
@@ -1794,6 +1871,14 @@ function go(){clearInterval(t);if(!matchMedia('(prefers-reduced-motion:reduce)')
 document.querySelector('.tq-prev').onclick=()=>{show(i-1);go()};document.querySelector('.tq-next').onclick=()=>{show(i+1);go()};
 const box=document.querySelector('.tq');box.addEventListener('mouseenter',()=>clearInterval(t));box.addEventListener('mouseleave',go);
 show(0);go();addEventListener('resize',()=>{st.style.height=sl[i].offsetHeight+'px'});addEventListener('hashchange',()=>setTimeout(()=>{st.style.height=sl[i].offsetHeight+'px'},50));})();
+(function(){const sx=document.querySelector('.sx');if(sx){const tb=[...sx.querySelectorAll('.sx-tabs button')],ps=[...sx.querySelectorAll('.sx-p')],im=[...sx.querySelectorAll('.sx-r img')];let i=0,t=null,vis=false;const D=7000;sx.style.setProperty('--sxd',D+'ms');
+const set=n=>{i=(n+tb.length)%tb.length;tb.forEach((b,k)=>{b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1});ps.forEach((p,k)=>{p.classList.toggle('on',k===i);p.hidden=k!==i});im.forEach((m,k)=>m.classList.toggle('on',k===i));if(sx.classList.contains('auto')){const b=tb[i];b.style.animation='none';b.offsetWidth;b.style.animation=''}};
+const stop=()=>{clearInterval(t);t=null;sx.classList.remove('auto')};
+const tick=()=>{if(document.hidden||!vis||sx.classList.contains('hold')||sx.closest('.page').hidden)return;set(i+1)};
+tb.forEach((b,k)=>{b.addEventListener('click',()=>{stop();set(k)});b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();stop();set(i+(e.key==='ArrowRight'?1:-1));tb[i].focus()}})});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){sx.classList.add('auto');t=setInterval(tick,D);sx.addEventListener('mouseenter',()=>sx.classList.add('hold'));sx.addEventListener('mouseleave',()=>sx.classList.remove('hold'));sx.addEventListener('focusin',()=>sx.classList.add('hold'));sx.addEventListener('focusout',()=>sx.classList.remove('hold'));new IntersectionObserver(e=>{vis=e[0].isIntersecting},{threshold:.3}).observe(sx)}}
+const rows=document.querySelectorAll('.v-ix li');if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.6});rows.forEach(r=>io.observe(r))}else rows.forEach(r=>r.classList.add('in'));})();
+
 </script>
 </body>
 </html>

@@ -1307,6 +1307,14 @@ body .txt .nh.sub{margin-top:1.6em}
 /* stage tabs stay on one line at every width; scroll sideways if they ever run out of room */
 .sx-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:0 clamp(14px,1.9vw,28px)}.sx-tabs::-webkit-scrollbar{display:none}.sx-tabs button{flex:none;white-space:nowrap}
 @media(max-width:1200px){.sx-tabs{gap:0 14px}.sx-tabs button{font-size:11.5px;letter-spacing:.04em}}@media(max-width:960px),(max-width:420px){.sx-tabs{gap:0 12px}.sx-tabs button{font-size:11px;letter-spacing:.03em}}
+
+/* lighter phone homepage: compact consent bar, four work tiles, two thinking items */
+@media(max-width:700px){
+#ck{left:10px;right:10px;bottom:10px;padding:12px 14px;font-size:13px;line-height:1.45}
+#ck p{margin:0 0 10px}#ck button{padding:8px 14px;font-size:14px;margin-right:8px}
+[data-route=home] .m5g a[href="#work-fraud"],[data-route=home] .m5g a[href="#work-ferrellgas"]{display:none}
+[data-route=home] .v-th li:nth-child(n+3){display:none}
+}
 </style>
 </head>
 <body>

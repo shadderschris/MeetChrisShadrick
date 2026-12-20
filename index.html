@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
 <title>Chris Shadrick | Independent brand strategist</title>
 <meta name="description" content="Chris Shadrick is an independent brand strategist who works with agencies and consultancies on brand positioning and value propositions.">
@@ -922,10 +923,8 @@ body .cv-lines em{display:block;margin-top:3px;text-align:left}
 body .txt .nh{margin:0 0 .6em;font-family:var(--disp);font-weight:500;font-size:clamp(21px,2.1vw,30px);line-height:1.16;letter-spacing:-.025em;color:var(--ink);max-width:none;text-wrap:pretty}
 
 /* ===== v4: rebuild from the brief of 20 December 2026 ===== */
-@font-face{font-family:"DM Sans";src:url(fonts/dm-sans.woff2) format("woff2");font-weight:100 1000;font-style:normal;font-display:swap}
-@font-face{font-family:"DM Sans";src:url(fonts/dm-sans-italic.woff2) format("woff2");font-weight:100 1000;font-style:italic;font-display:swap}
 :root,:root[data-theme]{--bg:#F5F2EB;--ink:#1D1B19;--text:#2b2826;--g:#BB341C;--au:#1D1B19;--paper:#F5F2EB;--rust:#BB341C;--blush:#F2A48F;
---disp:"DM Sans",system-ui,-apple-system,Arial,sans-serif;--sans:"DM Sans",system-ui,-apple-system,Arial,sans-serif;--serif:"DM Sans",system-ui,-apple-system,Arial,sans-serif}
+--disp:"Instrument Serif",Georgia,"Times New Roman",serif;--sans:Geist,system-ui,-apple-system,Arial,sans-serif;--serif:Geist,system-ui,-apple-system,Arial,sans-serif;--mono:"Geist Mono",ui-monospace,Menlo,monospace}
 body{font-family:var(--sans);font-size:18px;line-height:1.55;background:var(--bg)}
 body .wrap{max-width:1240px}
 body .ph,body .ctitle,body .txt .nh,body .sh,body a.next b,body .pull p,body .about-copy .big,body .career b,body .habits h3{font-weight:700;letter-spacing:-.02em}
@@ -1081,37 +1080,121 @@ body header.site .name{font-size:22px}
 body .contact .fbig,body footer.site .fbig{font-size:clamp(28px,4vw,52px);line-height:1.1;font-weight:700;letter-spacing:-.025em;margin:0;max-width:22em}
 body .contact .fbig a,body footer.site .fbig a{color:var(--blush);text-decoration:none}
 body .contact .fbig a{color:var(--rust)}
+
+/* ===== v5: serif display, mono labels, the work back in view ===== */
+@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Geist;src:url(fonts/geist.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url(fonts/geist-mono.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+body{font-family:var(--sans);letter-spacing:-.005em}
+body .ph,body .ctitle,body .txt .nh,body .sh,body a.next b,body .pull p,body .about-copy .big,body .habits h3,body .rl dt,body .contact .fbig,body footer.site .fbig,
+.v-hero h1,.v-card b,.v-ix a b,.v-quote blockquote,.v-workh h1,.v-top h1,.v-lead p,.v-cmp b,.v-prop,.v-kv dd,.v-res dt,.v-contact h1,.m5 b,.d5 h2{font-family:var(--disp);font-weight:400;letter-spacing:-.012em}
+.v-eye,body .v-case .lab,.v-grp,.v-selh h2,.v-quote h2,.v-cmp span,.v-buy h4,.v-res h4,.v-tag,.v-ix a span,body header.site .nr,.v-kv dt{font-family:var(--mono);font-weight:500;font-size:12.5px;line-height:1.4;letter-spacing:.06em;text-transform:uppercase}
+.v-selh h2,.v-grp,.v-quote h2,body .v-case .lab{color:var(--rust)}
+.v-ix a span em{font-family:var(--mono)}
+body header.site .name{display:flex;align-items:baseline;gap:14px;font-family:var(--disp);font-weight:400;font-size:28px;letter-spacing:-.01em}
+body header.site .nr{color:var(--rust);border-left:1px solid var(--rust);padding-left:14px}
+body header.site nav a{font-size:16px}
+/* hero */
+.h5{padding-bottom:clamp(36px,5vw,72px)}
+.v-hero.h5 h1{margin:clamp(20px,2.6vw,36px) 0 0;font-size:clamp(46px,7.6vw,104px);line-height:.98;letter-spacing:-.022em;max-width:13.5em;text-wrap:balance}
+.v-hero h1 em,.d5 h2 em{font-style:italic;color:var(--rust)}
+.h5-b{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:24px clamp(32px,7vw,120px);margin-top:clamp(28px,4vw,56px);align-items:start}
+.h5 .v-say{margin:0;font-size:clamp(19px,1.7vw,22px);line-height:1.42;max-width:30em}
+.h5 .v-cl{margin:0;font-size:16px;line-height:1.5}
+.h5 .v-cl b{display:block;margin:0 0 6px;font-family:var(--mono);font-weight:500;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--rust)}
+/* work mosaic */
+.m5g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(28px,3.4vw,48px) clamp(14px,1.8vw,24px)}
+.m5{grid-column:span 4;display:block;text-decoration:none;color:var(--ink)}
+.m5 .pic{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--soft)}
+.m5 .pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.m5:hover .pic img{transform:scale(1.03)}
+.m5 .v-eye{display:block;margin-top:16px}
+.m5 b{display:block;margin-top:8px;font-size:clamp(26px,2.6vw,36px);line-height:1.05;text-wrap:balance}
+.m5.lead5{grid-column:span 7;position:relative;color:#fff}
+.m5.lead5 .pic{aspect-ratio:auto;height:100%;min-height:clamp(340px,40vw,540px)}
+.m5.lead5 .cap{position:absolute;inset:auto 0 0 0;padding:clamp(80px,10vw,140px) clamp(22px,2.7vw,36px) clamp(22px,2.7vw,34px);background:linear-gradient(to top,rgba(20,16,14,.86),rgba(20,16,14,0))}
+.m5.lead5 .v-eye{margin:0;color:#fff}
+.m5.lead5 b{margin-top:12px;font-size:clamp(34px,4.4vw,60px);line-height:1;max-width:12em}
+.m5g .v-card{grid-column:span 5;min-height:0}
+.v-card b{font-size:clamp(34px,4.2vw,58px);line-height:1;max-width:11em}
+/* dark band */
+.d5{--bg:#1D1B19;--ink:#F5F2EB;--text:#d9d4c9;--muted:#a59f94;--line:rgba(245,242,235,.2);--g:#F2A48F;background:#1D1B19;color:var(--text);margin-top:clamp(64px,9vw,128px);padding:clamp(56px,8vw,112px) 0 clamp(56px,8vw,112px)}
+.d5 .v-eye{color:var(--blush)}
+.d5 h2{margin:clamp(16px,2vw,24px) 0 clamp(32px,4.4vw,60px);font-size:clamp(34px,5vw,68px);line-height:1.02;color:#fff;max-width:14em;text-wrap:balance}
+.d5 h2 em{color:var(--blush)}
+.d5 .pattern{border-top-color:var(--ink)}
+.d5 .pr b{font-family:var(--disp);font-weight:400;font-size:clamp(22px,2.1vw,28px);line-height:1.1;color:#fff}
+.d5 .pr{font-size:18px;padding:20px 0}
+/* index */
+.v-ix a{font-size:inherit}
+.v-ix a b{font-size:clamp(28px,3.4vw,46px);line-height:1.04}
+.v-th a b{font-size:clamp(24px,2.7vw,36px)}
+.v-ix a.hasp{grid-template-columns:clamp(96px,13vw,176px) minmax(0,1fr) auto;column-gap:clamp(16px,2.4vw,36px)}
+.v-ix a.hasp .tp{grid-column:1;grid-row:1/3;aspect-ratio:4/3;overflow:hidden;background:var(--soft)}
+.v-ix a.hasp .tp img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.v-ix a.hasp:hover .tp img{transform:scale(1.05)}
+.v-ix a.hasp span:not(.tp),.v-ix a.hasp b{grid-column:2}
+.v-ix a.hasp span:not(.tp){align-self:end}.v-ix a.hasp b{align-self:start}
+.v-ix a.hasp i{grid-column:3}
+.v-workh h1{font-size:clamp(56px,9vw,128px);line-height:.95}
+.v-quote blockquote{font-size:clamp(30px,4vw,56px);line-height:1.04}
+.v-top h1{font-size:clamp(44px,7.4vw,104px);line-height:.98;letter-spacing:-.02em}
+.v-lead p{font-size:clamp(28px,3.4vw,46px);line-height:1.08}
+.v-cmp b{font-size:clamp(32px,4vw,56px);line-height:1}
+.v-kv dd{font-size:clamp(24px,2.4vw,32px);line-height:1.1}
+.v-res dt{font-size:clamp(36px,4vw,54px)}
+body .txt .nh{font-size:clamp(26px,2.6vw,36px);line-height:1.08}
+body .ctitle{font-size:clamp(44px,7vw,100px);line-height:.98}
+body .about-copy .big{font-size:clamp(30px,3.6vw,48px);line-height:1.05}
+body .rl dt{letter-spacing:-.02em}
+body .contact .fbig,body footer.site .fbig{font-size:clamp(34px,5vw,68px);line-height:1.02;letter-spacing:-.015em;font-weight:400}
+body .contact .fbig a,body footer.site .fbig a{font-style:italic}
+@media(max-width:860px){
+.h5-b{grid-template-columns:minmax(0,1fr)}
+.m5,.m5.lead5,.m5g .v-card{grid-column:1/-1}
+.m5.lead5 .pic{min-height:300px}
+.m5g .v-card{min-height:240px}
+}
+@media(max-width:520px){body header.site .nr{display:none}body header.site .name{font-size:26px}}
 </style>
 </head>
 <body>
 <header class="site"><div class="wrap topbar">
-<a class="name" href="#home">Chris Shadrick</a>
+<a class="name" href="#home" aria-label="Chris Shadrick, strategist. Home"><span class="nm">Chris Shadrick</span><span class="nr" aria-hidden="true"><i id="nrw">Brand</i> strategist</span></a>
 <button type="button" class="mb" aria-expanded="false" aria-controls="mnav">Menu</button>
 <nav aria-label="Main" id="mnav"><a href="#work" data-nav="work">Work</a><a href="#thinking" data-nav="thinking">Thinking</a><a href="#about" data-nav="about">About</a><a href="#contact" data-nav="contact">Contact</a></nav>
 </div></header>
 <main id="main">
 <section class="page" data-route="home" data-title="Chris Shadrick" hidden>
 <div class="wrap">
-<header class="v-hero">
-<p class="v-eye">Independent brand strategist<i>/</i>London</p>
-<div class="v-hero-g">
-<h1>I believe brand is what makes a business worth more than what it sells</h1>
-<div><p class="v-say">A strategist by trade, with an enduring fascination for human behaviour, emerging technology and what makes businesses successful. My work spans everything from building more desirable brands to inventing entirely new commercial propositions.</p>
+<header class="v-hero h5">
+<p class="v-eye">Independent strategist<i>/</i>London</p>
+<h1>I believe brand is what makes a business <em>worth more</em> than what it sells</h1>
+<div class="h5-b">
+<p class="v-say">A strategist by trade, with an enduring fascination for human behaviour, emerging technology and what makes businesses successful. My work spans everything from building more desirable brands to inventing entirely new commercial propositions.</p>
+<div><p class="v-cl"><b>Clients include</b>Unilever, Google, Avis, Mercedes-AMG Petronas F1, Hyundai, Sharecare, Heineken and BP</p>
 <a class="v-act" href="#contact">Get in touch&nbsp;↗</a></div>
 </div>
-<p class="v-cl"><b>Clients include</b> Unilever, Google, Avis, Mercedes-AMG Petronas F1, Hyundai, Sharecare, Heineken and BP</p>
 </header>
 <section aria-labelledby="selh">
 <div class="v-selh"><h2 id="selh">Selected work</h2><a href="#work">All work&nbsp;→</a></div>
-<div class="v-pair">
+<div class="m5g">
+<a class="m5 lead5" href="#work-avis"><span class="pic"><img src="img/avis-london.webp" style="object-position:35% 30%" alt="Avis campaign on the London Underground" decoding="async" fetchpriority="high"></span><span class="cap"><span class="v-eye">Avis<i>/</i>Creative strategy</span><b>Something new for We Try Harder to prove</b></span></a>
 <a class="v-card" href="#work-fraud"><span class="v-eye">Verisk<i>/</i>Product positioning</span><b>The obvious word was confidence, and I argued against it</b><span class="ar" aria-hidden="true">↗</span></a>
-<a class="v-card rust" href="#work-avis"><span class="v-eye">Avis<i>/</i>Creative strategy</span><b>Something new for We Try Harder to prove</b><span class="ar" aria-hidden="true">↗</span></a>
+<a class="m5 " href="#work-askmd"><span class="pic"><img src="img/askmd-get-to-know-you.webp" alt="" loading="lazy" decoding="async"></span><span class="v-eye">Sharecare AskMD<i>/</i>Positioning</span><b>Healthcare that takes your side</b></a><a class="m5 " href="#work-mercedes"><span class="pic"><img src="img/mercedes-race-weekend.webp" alt="" loading="lazy" decoding="async"></span><span class="v-eye">Mercedes-AMG Petronas F1<i>/</i>Experience</span><b>Inside the greatest sporting machine in the world</b></a><a class="m5 " href="#work-victorinox"><span class="pic"><img src="img/victorinox-campaign.webp" style="object-position:0% 50%" alt="" loading="lazy" decoding="async"></span><span class="v-eye">Victorinox<i>/</i>Creative strategy</span><b>An outdoor brand for a world stuck indoors</b></a>
 </div>
-<ol class="v-ix v-two"><li><a href="#work-ferrellgas"><span>Ferrellgas</span><b>Real life runs on propane</b><i aria-hidden="true">↗</i></a></li><li><a href="#work-wgc"><span>Westlake</span><b>Helping manufacturers get more from what they make</b><i aria-hidden="true">↗</i></a></li></ol>
 </section>
+</div>
+<section class="d5" aria-labelledby="d5h"><div class="wrap">
+<p class="v-eye">A different way to compete</p>
+<h2 id="d5h">Finding strategic opportunities in what the market had <em>overlooked</em></h2>
+<div class="pattern"><div class="ph2"><span>Client</span><span>Conventional thinking</span><span>Strategic discovery</span></div><a class="pr" href="#work-askmd"><b>AskMD</b><span class="g1">Better answers to health questions</span><span class="g2">As medical information becomes freely available through AI, knowing what to do with it becomes more valuable</span></a><a class="pr" href="#work-wgc"><b>Westlake Global Compounds</b><span class="g1">The performance of the material</span><span class="g2">The commercial possibilities a material opens up for the manufacturer’s own product</span></a><a class="pr" href="#work-avis"><b>Avis</b><span class="g1">Making car hire more appealing</span><span class="g2">Acknowledging the industry’s shortcomings as a means of earning customer trust</span></a><a class="pr" href="#work-mercedes"><b>Mercedes-AMG Petronas F1</b><span class="g1">The spectacle of race day</span><span class="g2">The largely inaccessible world of Formula 1 between races</span></a><a class="pr" href="#work-victorinox"><b>Victorinox</b><span class="g1">Equipping people for outdoor adventure</span><span class="g2">Finding new uses for the brand’s ingenuity when everyday life moved indoors</span></a></div>
+</div></section>
+<div class="wrap">
 <section aria-labelledby="thh">
 <div class="v-selh" style="margin-top:clamp(40px,6vw,88px)"><h2 id="thh">Thinking</h2><a href="#thinking">All thinking&nbsp;→</a></div>
-<ol class="v-ix v-th"><li><a href="https://www.warc.com/en/article/behavioural-science-didnt-fail-marketing-marketing-failed-behavioural-science-744508d3d533432e8a5bacf733e42298" target="_blank" rel="noopener"><span>WARC <em>24 April 2026</em></span><b>Behavioural science didn’t fail marketing. Marketing failed behavioural science</b><i aria-hidden="true">↗</i></a></li><li><a href="https://open.spotify.com/episode/1rKmtxg3JLrwCLW5Fv1cQX" target="_blank" rel="noopener"><span>Inspiring Futures podcast <em>5 May 2026</em></span><b>How Ammunition moved from home and building categories to complex growth problems, with Kelly Heilpern</b><i aria-hidden="true">↗</i></a></li><li><a href="https://www.campaignlive.co.uk/article/stop-simply-talking-about-growth-here-s-how-to-deliver-it/404c91yh5ywzax8hykw29wjz4j" target="_blank" rel="noopener"><span>Campaign</span><b>Stop simply talking about growth. Here’s how to deliver it</b><i aria-hidden="true">↗</i></a></li></ol>
+<ol class="v-ix v-th"><li><a href="https://lnkd.in/p/e-8EC882" target="_blank" rel="noopener"><span>LinkedIn, in conversation with Jeremy Heilpern <em>December 2026</em></span><b>I think 2027 could be a very good year for brand</b><i aria-hidden="true">↗</i></a></li><li><a href="https://www.warc.com/en/article/behavioural-science-didnt-fail-marketing-marketing-failed-behavioural-science-744508d3d533432e8a5bacf733e42298" target="_blank" rel="noopener"><span>WARC <em>24 April 2026</em></span><b>Behavioural science didn’t fail marketing. Marketing failed behavioural science</b><i aria-hidden="true">↗</i></a></li><li><a href="https://open.spotify.com/episode/1rKmtxg3JLrwCLW5Fv1cQX" target="_blank" rel="noopener"><span>Inspiring Futures podcast <em>5 May 2026</em></span><b>How Ammunition moved from home and building categories to complex growth problems, with Kelly Heilpern</b><i aria-hidden="true">↗</i></a></li></ol>
 </section>
 <figure class="v-quote"><h2>Hired again</h2><blockquote>I’ve known and worked with Chris for 13 years, and I’ve chosen to work with him at several agencies along the way.</blockquote><figcaption>Audelia Boker, VP Marketing, Sentrycs</figcaption></figure>
 </div>
@@ -1120,7 +1203,7 @@ body .contact .fbig a{color:var(--rust)}
 <div class="wrap">
 <header class="v-workh"><h1>Thinking</h1></header>
 <h2 class="v-grp">Articles, interviews and talks</h2>
-<ol class="v-ix v-th"><li><a href="https://www.warc.com/en/article/behavioural-science-didnt-fail-marketing-marketing-failed-behavioural-science-744508d3d533432e8a5bacf733e42298" target="_blank" rel="noopener"><span>WARC <em>24 April 2026</em></span><b>Behavioural science didn’t fail marketing. Marketing failed behavioural science</b><i aria-hidden="true">↗</i></a></li><li><a href="https://open.spotify.com/episode/1rKmtxg3JLrwCLW5Fv1cQX" target="_blank" rel="noopener"><span>Inspiring Futures podcast <em>5 May 2026</em></span><b>How Ammunition moved from home and building categories to complex growth problems, with Kelly Heilpern</b><i aria-hidden="true">↗</i></a></li><li><a href="https://www.campaignlive.co.uk/article/stop-simply-talking-about-growth-here-s-how-to-deliver-it/404c91yh5ywzax8hykw29wjz4j" target="_blank" rel="noopener"><span>Campaign</span><b>Stop simply talking about growth. Here’s how to deliver it</b><i aria-hidden="true">↗</i></a></li><li><a href="https://www.warc.com/en/article/a-simple-solution-to-wastage-in-advertising--b723889b220844978c9c0ff5c857c425" target="_blank" rel="noopener"><span>WARC <em>21 February 2024</em></span><b>A simple solution to wastage in advertising</b><i aria-hidden="true">↗</i></a></li><li><a href="https://www.campaignlive.co.uk/article/diary-of-becoming-a-b-corp-why-agencies-can-become-a-force-for-good/4d886cdctj00e31qvanvfqyrck" target="_blank" rel="noopener"><span>Campaign</span><b>Diary of becoming a B Corp: why agencies can become a force for good</b><i aria-hidden="true">↗</i></a></li><li><a href="https://digiday.com/marketing/away-from-tactical-media-buying-advertisers-are-shifting-their-in-housing-efforts/" target="_blank" rel="noopener"><span>Digiday, quoted <em>29 November 2022</em></span><b>‘Away from tactical media buying’: advertisers shifting in-housing efforts to gain more ad spend control</b><i aria-hidden="true">↗</i></a></li></ol>
+<ol class="v-ix v-th"><li><a href="https://lnkd.in/p/e-8EC882" target="_blank" rel="noopener"><span>LinkedIn, in conversation with Jeremy Heilpern <em>December 2026</em></span><b>I think 2027 could be a very good year for brand</b><i aria-hidden="true">↗</i></a></li><li><a href="https://www.warc.com/en/article/behavioural-science-didnt-fail-marketing-marketing-failed-behavioural-science-744508d3d533432e8a5bacf733e42298" target="_blank" rel="noopener"><span>WARC <em>24 April 2026</em></span><b>Behavioural science didn’t fail marketing. Marketing failed behavioural science</b><i aria-hidden="true">↗</i></a></li><li><a href="https://open.spotify.com/episode/1rKmtxg3JLrwCLW5Fv1cQX" target="_blank" rel="noopener"><span>Inspiring Futures podcast <em>5 May 2026</em></span><b>How Ammunition moved from home and building categories to complex growth problems, with Kelly Heilpern</b><i aria-hidden="true">↗</i></a></li><li><a href="https://www.campaignlive.co.uk/article/stop-simply-talking-about-growth-here-s-how-to-deliver-it/404c91yh5ywzax8hykw29wjz4j" target="_blank" rel="noopener"><span>Campaign</span><b>Stop simply talking about growth. Here’s how to deliver it</b><i aria-hidden="true">↗</i></a></li><li><a href="https://www.warc.com/en/article/a-simple-solution-to-wastage-in-advertising--b723889b220844978c9c0ff5c857c425" target="_blank" rel="noopener"><span>WARC <em>21 February 2024</em></span><b>A simple solution to wastage in advertising</b><i aria-hidden="true">↗</i></a></li><li><a href="https://www.campaignlive.co.uk/article/diary-of-becoming-a-b-corp-why-agencies-can-become-a-force-for-good/4d886cdctj00e31qvanvfqyrck" target="_blank" rel="noopener"><span>Campaign</span><b>Diary of becoming a B Corp: why agencies can become a force for good</b><i aria-hidden="true">↗</i></a></li><li><a href="https://digiday.com/marketing/away-from-tactical-media-buying-advertisers-are-shifting-their-in-housing-efforts/" target="_blank" rel="noopener"><span>Digiday, quoted <em>29 November 2022</em></span><b>‘Away from tactical media buying’: advertisers shifting in-housing efforts to gain more ad spend control</b><i aria-hidden="true">↗</i></a></li></ol>
 </div>
 </section>
 <section class="page" data-route="about" data-title="About" hidden>
@@ -1172,9 +1255,9 @@ body .contact .fbig a{color:var(--rust)}
 <div class="wrap">
 <header class="v-workh"><h1>Work</h1></header>
 <h2 class="v-grp">Selected projects</h2>
-<ol class="v-ix" id="ix"><li><a href="#work-fraud"><span>Verisk</span><b>The obvious word was confidence, and I argued against it</b><i aria-hidden="true">↗</i></a></li><li><a href="#work-avis"><span>Avis</span><b>Something new for We Try Harder to prove</b><i aria-hidden="true">↗</i></a></li><li><a href="#work-ferrellgas"><span>Ferrellgas</span><b>Real life runs on propane</b><i aria-hidden="true">↗</i></a></li><li><a href="#work-wgc"><span>Westlake</span><b>Helping manufacturers get more from what they make</b><i aria-hidden="true">↗</i></a></li><li><a href="#work-askmd"><span>Sharecare AskMD</span><b>Healthcare that takes your side</b><i aria-hidden="true">↗</i></a></li><li><a href="#work-unilever"><span>Unilever with NVIDIA</span><b>The AI studio behind 20+ Unilever brands</b><i aria-hidden="true">↗</i></a></li><li><a href="#work-levelup"><span>NHS</span><b>Getting children ready for secondary school in lockdown</b><i aria-hidden="true">↗</i></a></li><li><a href="#work-victorinox"><span>Victorinox</span><b>An outdoor brand for a world stuck indoors</b><i aria-hidden="true">↗</i></a></li><li><a href="#work-mercedes"><span>Mercedes-AMG Petronas F1 Team</span><b>Inside the greatest sporting machine in the world</b><i aria-hidden="true">↗</i></a></li></ol>
+<ol class="v-ix" id="ix"><li><a class="hasp" href="#work-fraud"><span class="tp"><img src="img/verisk-act.webp" alt="" loading="lazy" decoding="async"></span><span>Verisk</span><b>The obvious word was confidence, and I argued against it</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-avis"><span class="tp"><img src="img/avis-london.webp" alt="" loading="lazy" decoding="async"></span><span>Avis</span><b>Something new for We Try Harder to prove</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-ferrellgas"><span class="tp"><img src="img/ferrellgas-tank.webp" alt="" loading="lazy" decoding="async"></span><span>Ferrellgas</span><b>Real life runs on propane</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-wgc"><span class="tp"><img src="img/wgc-stand.webp" alt="" loading="lazy" decoding="async"></span><span>Westlake</span><b>Helping manufacturers get more from what they make</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-askmd"><span class="tp"><img src="img/askmd-get-to-know-you.webp" alt="" loading="lazy" decoding="async"></span><span>Sharecare AskMD</span><b>Healthcare that takes your side</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-unilever"><span class="tp"><img src="img/unilever-nexxus-build.webp" alt="" loading="lazy" decoding="async"></span><span>Unilever with NVIDIA</span><b>The AI studio behind 20+ Unilever brands</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-levelup"><span class="tp"><img src="img/levelup-social.webp" alt="" loading="lazy" decoding="async"></span><span>NHS</span><b>Getting children ready for secondary school in lockdown</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-victorinox"><span class="tp"><img src="img/victorinox-campaign.webp" style="object-position:0% 50%" alt="" loading="lazy" decoding="async"></span><span>Victorinox</span><b>An outdoor brand for a world stuck indoors</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-mercedes"><span class="tp"><img src="img/mercedes-race-weekend.webp" alt="" loading="lazy" decoding="async"></span><span>Mercedes-AMG Petronas F1 Team</span><b>Inside the greatest sporting machine in the world</b><i aria-hidden="true">↗</i></a></li></ol>
 <h2 class="v-grp">More projects</h2>
-<ol class="v-ix" id="ix2"><li><a href="#work-zipcar"><span>Zipcar</span><b>Making Zipcar the key to a London summer</b><i aria-hidden="true">↗</i></a></li><li><a href="#work-weekender"><span>Avis and Mercedes-Benz</span><b>Inspiring the world to upgrade their weekend</b><i aria-hidden="true">↗</i></a></li><li><a href="#work-hyundai"><span>Hyundai</span><b>The UK’s number one automotive website</b><i aria-hidden="true">↗</i></a></li><li><a href="#work-mg"><span>MG Motor</span><b>A legacy car brand for the electric age</b><i aria-hidden="true">↗</i></a></li><li><a href="#work-ee"><span>EE</span><b>EE, the new destination for gaming</b><i aria-hidden="true">↗</i></a></li></ol>
+<ol class="v-ix" id="ix2"><li><a class="hasp" href="#work-zipcar"><span class="tp"><img src="img/zipcar-2024-ooh.webp" alt="" loading="lazy" decoding="async"></span><span>Zipcar</span><b>Making Zipcar the key to a London summer</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-weekender"><span class="tp"><img src="img/weekender-still.webp" alt="" loading="lazy" decoding="async"></span><span>Avis and Mercedes-Benz</span><b>Inspiring the world to upgrade their weekend</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-hyundai"><span class="tp"><img src="img/hyundai-life.webp" alt="" loading="lazy" decoding="async"></span><span>Hyundai</span><b>The UK’s number one automotive website</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-mg"><span class="tp"><img src="img/mg-devices.webp" alt="" loading="lazy" decoding="async"></span><span>MG Motor</span><b>A legacy car brand for the electric age</b><i aria-hidden="true">↗</i></a></li><li><a class="hasp" href="#work-ee"><span class="tp"><img src="img/ee-48sheet.webp" alt="" loading="lazy" decoding="async"></span><span>EE</span><b>EE, the new destination for gaming</b><i aria-hidden="true">↗</i></a></li></ol>
 </div>
 </section>
 <section class="page" data-route="work-askmd" data-title="Healthcare that takes your side" hidden>
@@ -1691,6 +1774,7 @@ mb.addEventListener('click',()=>{const o=hd.classList.toggle('open');mb.setAttri
 addEventListener('hashchange',shut);hd.querySelectorAll('nav a,.name').forEach(a=>a.addEventListener('click',shut));
 addEventListener('keydown',e=>{if(e.key==='Escape')shut()});
 }
+(function(){const w=document.getElementById('nrw');if(!w||matchMedia("(prefers-reduced-motion:reduce)").matches)return;const ws=['Brand','Behavioural','Business','Innovation'];let k=0;const fit=()=>{w.style.width='auto';return w.getBoundingClientRect().width};const set=()=>{w.style.width=fit()+'px'};(document.fonts?document.fonts.ready:Promise.resolve()).then(set);setInterval(()=>{if(document.hidden)return;w.classList.add('out');setTimeout(()=>{const a=w.getBoundingClientRect().width;k=(k+1)%ws.length;w.textContent=ws[k];const b=fit();w.style.width=a+'px';w.offsetWidth;w.style.width=b+'px';setTimeout(()=>w.classList.remove('out'),280)},260)},3200)})();
 (function(){document.querySelectorAll('.gal .half').forEach(g=>{const i=g.querySelector('img');if(!i)return;const w=+i.getAttribute('width'),h=+i.getAttribute('height');if(w&&h)g.style.flexGrow=(w/h).toFixed(3)})})();
 (function(){const L=[...document.querySelectorAll('#ix a,#ix2 a')];L.forEach((a,i)=>{const pg=document.querySelector('.page[data-route="'+a.getAttribute('href').slice(1)+'"]');if(!pg)return;const n=L[(i+1)%L.length],nx=pg.querySelector('a.next');if(!nx)return;nx.setAttribute('href',n.getAttribute('href'));nx.querySelector('b').textContent=n.querySelector('b').textContent;nx.querySelector('em').textContent=n.querySelector('span').textContent})})();
 </script>

@@ -1315,6 +1315,22 @@ body .txt .nh.sub{margin-top:1.6em}
 [data-route=home] .m5g a[href="#work-fraud"],[data-route=home] .m5g a[href="#work-ferrellgas"]{display:none}
 [data-route=home] .v-th li:nth-child(n+3){display:none}
 }
+
+/* situation picker */
+.pick{max-width:760px;margin:clamp(56px,8vw,110px) 0}
+.pick h2{font:400 clamp(30px,4.4vw,52px)/1.08 var(--disp);margin:0 0 14px;color:var(--ink)}
+.pick .pk-i{font-size:18px;line-height:1.55;margin:0 0 26px;max-width:620px}
+.pk-l{display:flex;flex-direction:column;border-top:1px solid var(--line,rgba(29,27,25,.2))}
+.pk-l button{appearance:none;background:none;border:0;border-bottom:1px solid rgba(29,27,25,.2);text-align:left;padding:16px 36px 16px 0;font:500 18px/1.35 Geist,system-ui,sans-serif;color:var(--ink);cursor:pointer;position:relative}
+.pk-l button::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:22px;color:#BB341C}
+.pk-l button[aria-selected=true]{color:#BB341C;font-weight:700}.pk-l button[aria-selected=true]::after{content:"\2212"}
+.pk-l button:hover{color:#BB341C}.pk-l button:focus-visible{outline:3px solid #BB341C;outline-offset:2px}
+.pk-p{margin:0;padding:22px 22px 8px;background:#1D1B19;color:#F5F2EB}
+.pk-p[hidden]{display:none}
+.pk-p p{margin:0 0 18px;font-size:18px;line-height:1.45}
+.pk-p span{display:block;font:500 12px/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#F2A48F;margin-bottom:6px}
+.pk-p b{font-weight:400;font-family:var(--disp);font-size:clamp(22px,2.6vw,28px);line-height:1.25}
+.pk-p .pk-x{display:flex;flex-wrap:wrap;gap:6px 22px}.pk-p .pk-x a{color:#F2A48F;font-weight:700;white-space:nowrap;text-decoration:none}.pk-p .pk-x a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -1358,6 +1374,21 @@ body .txt .nh.sub{margin-top:1.6em}
 <ol class="v-ix v-th"><li><a href="https://lnkd.in/p/e-8EC882" target="_blank" rel="noopener"><span>LinkedIn, in conversation with Jeremy Heilpern <em>December 2026</em></span><b>I think 2027 could be a very good year for brand</b><i aria-hidden="true">↗</i></a></li><li><a href="https://www.warc.com/en/article/behavioural-science-didnt-fail-marketing-marketing-failed-behavioural-science-744508d3d533432e8a5bacf733e42298" target="_blank" rel="noopener"><span>WARC <em>24 April 2026</em></span><b>Behavioural science didn’t fail marketing. Marketing failed behavioural science</b><i aria-hidden="true">↗</i></a></li><li><a href="https://open.spotify.com/episode/1rKmtxg3JLrwCLW5Fv1cQX" target="_blank" rel="noopener"><span>Inspiring Futures podcast <em>5 May 2026</em></span><b>How Ammunition moved from home and building categories to complex growth problems, with Kelly Heilpern</b><i aria-hidden="true">↗</i></a></li></ol>
 </section>
 <figure class="v-quote"><h2>Hired again</h2><blockquote>I’ve known and worked with Chris for 13 years, and I’ve chosen to work with him at several agencies along the way.</blockquote><figcaption>Audelia Boker, VP Marketing, Sentrycs</figcaption></figure>
+<section class="pick" aria-labelledby="pk-h">
+<h2 id="pk-h">Where are you right now?</h2>
+<p class="pk-i">Brand turns into a money decision at a few predictable moments. Pick yours and I&#8217;ll show you what I&#8217;d look into first and what you&#8217;d have in your hands at the end.</p>
+<div class="pk-l" role="tablist" aria-label="Your situation"><button type="button" role="tab" id="pk-t0" aria-controls="pk-p" aria-selected="false" data-i="0">Our product is the same as everyone else’s</button><button type="button" role="tab" id="pk-t1" aria-controls="pk-p" aria-selected="false" data-i="1">Something free is already answering my customers’ questions</button><button type="button" role="tab" id="pk-t2" aria-controls="pk-p" aria-selected="false" data-i="2">My customers never see what I make</button><button type="button" role="tab" id="pk-t3" aria-controls="pk-p" aria-selected="false" data-i="3">People don’t care who they buy from</button><button type="button" role="tab" id="pk-t4" aria-controls="pk-p" aria-selected="false" data-i="4">Making content costs too much and takes too long</button></div>
+<div class="pk-p" id="pk-p" role="tabpanel" aria-live="polite" hidden>
+<p><span>I&#8217;d look into</span><b id="pk-a"></b></p>
+<p><span>You&#8217;d leave with</span><b id="pk-b"></b></p>
+<p class="pk-x"><a id="pk-c" href="#work">See it in the work</a><a href="#contact">Talk it through</a></p>
+</div>
+</section>
+<script>
+(function(){var D=[["Our product is the same as everyone else’s", "What it means to depend on what you sell, from your customer’s side, before they ever compare prices.", "A brand position built on what customers depend on you for.", "#work-ferrellgas", "Ferrellgas"], ["Something free is already answering my customers’ questions", "What people need once they have the answer.", "A position and value proposition for the moment after the answer.", "#work-askmd", "Sharecare AskMD"], ["My customers never see what I make", "The difference it makes to the finished product.", "A masterbrand strategy and positioning for something your customers never see.", "#work-wgc", "Westlake"], ["People don’t care who they buy from", "What people actually do when they choose, and what that says about what they care about.", "A comms and media strategy built on that behaviour.", "#work-avis", "Avis"], ["Making content costs too much and takes too long", "Where the cost sits, and whether one investment could serve every brief.", "A commercial case for a different way of producing creative.", "#work-unilever", "Unilever"]];var bs=[].slice.call(document.querySelectorAll('.pk-l button')),P=document.getElementById('pk-p');
+function pick(i){bs.forEach(function(b,j){b.setAttribute('aria-selected',String(i===j))});var d=D[i];document.getElementById('pk-a').textContent=d[1];document.getElementById('pk-b').textContent=d[2];var c=document.getElementById('pk-c');c.setAttribute('href',d[3]);c.textContent='See it in '+d[4];bs[i].after(P);P.hidden=false;if(window.cTrack)cTrack('pick_situation',{situation:d[0]})}
+bs.forEach(function(b){b.addEventListener('click',function(){pick(+b.dataset.i)})})})();
+</script>
 </div>
 </section>
 <section class="page" data-route="thinking" data-title="Thinking" hidden>
@@ -1955,6 +1986,7 @@ var ID='G-9RBBL7P8MV',K='ck-consent',box=document.getElementById('ck'),loaded=fa
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
 function load(){if(loaded)return;loaded=true;gtag('consent','update',{analytics_storage:'granted'});var t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(t);gtag('js',new Date());gtag('config',ID)}
+window.cTrack=function(n,p){if(loaded)gtag('event',n,p||{})};document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('mailto:')===0)cTrack('click_email');else if(h.indexOf('linkedin.com')>-1)cTrack('click_linkedin')});
 function get(){try{return localStorage.getItem(K)}catch(e){return null}}
 function set(v){try{localStorage.setItem(K,v)}catch(e){}}
 function clear(){var h=location.hostname.replace(/^www\./,'');['_ga','_ga_'+ID.slice(2)].forEach(function(n){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain=.'+h;document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'})}

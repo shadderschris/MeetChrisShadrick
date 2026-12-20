@@ -1290,6 +1290,15 @@ body .txt .nh.sub{margin-top:1.6em}
 .v-ev{grid-template-columns:minmax(0,1fr)}
 .v-t>div{gap:6px 16px;font-size:16px}
 }
+
+/* cookie consent */
+#ck{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:520px;background:#1D1B19;color:#F5F2EB;padding:20px 22px;border-radius:2px;font:15px/1.5 Geist,system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+#ck[hidden]{display:none}
+#ck p{margin:0 0 14px}
+#ck button{font:inherit;font-weight:700;padding:10px 18px;border:1px solid #F5F2EB;background:transparent;color:#F5F2EB;cursor:pointer;margin-right:10px;border-radius:2px}
+#ck button.y{background:#F5F2EB;color:#1D1B19}
+#ck button:focus-visible{outline:3px solid #F2A48F;outline-offset:2px}
+.fine #ckset{font:inherit;background:none;border:0;padding:0;margin-left:14px;color:inherit;text-decoration:underline;cursor:pointer;opacity:.8}
 </style>
 </head>
 <body>
@@ -1837,7 +1846,7 @@ body .txt .nh.sub{margin-top:1.6em}
 <span class="s-lab" style="opacity:.6">Contact</span>
 <p class="s-d fbig">If you&#8217;re working out where your business will find its next advantage, then let&#8217;s work it out together. <a href="mailto:crissitt@me.com" target="_blank" rel="noopener">Get in touch.</a></p>
 <div class="fl"><a href="mailto:crissitt@me.com" target="_blank" rel="noopener">crissitt@me.com</a><a href="https://www.linkedin.com/in/chrisshadrick" target="_blank" rel="noopener">LinkedIn</a><span>London</span><nav aria-label="Footer"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div>
-<p class="fine">Client work shown with figures as reported at the time.</p>
+<p class="fine">Client work shown with figures as reported at the time.<button id="ckset" type="button">Cookie settings</button></p>
 </div></footer>
 <script>
 {
@@ -1902,6 +1911,22 @@ tb.forEach((b,k)=>{b.addEventListener('click',()=>{stop();set(k)});b.addEventLis
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){sx.classList.add('auto');t=setInterval(tick,D);sx.addEventListener('mouseenter',()=>sx.classList.add('hold'));sx.addEventListener('mouseleave',()=>sx.classList.remove('hold'));sx.addEventListener('focusin',()=>sx.classList.add('hold'));sx.addEventListener('focusout',()=>sx.classList.remove('hold'));new IntersectionObserver(e=>{vis=e[0].isIntersecting},{threshold:.3}).observe(sx)}}
 const rows=document.querySelectorAll('.v-ix li');if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.6});rows.forEach(r=>io.observe(r))}else rows.forEach(r=>r.classList.add('in'));})();
 
+</script>
+<div id="ck" role="dialog" aria-label="Cookie consent" hidden><p>I use Google Analytics to see which pages get read. It sets cookies only if you accept. Nothing is collected if you decline.</p><button class="y" type="button" id="ckY">Accept</button><button type="button" id="ckN">Decline</button></div>
+<script>
+(function(){
+var ID='G-9RBBL7P8MV',K='ck-consent',box=document.getElementById('ck'),loaded=false;
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+function load(){if(loaded)return;loaded=true;gtag('consent','update',{analytics_storage:'granted'});var t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(t);gtag('js',new Date());gtag('config',ID)}
+function get(){try{return localStorage.getItem(K)}catch(e){return null}}
+function set(v){try{localStorage.setItem(K,v)}catch(e){}}
+function clear(){var h=location.hostname.replace(/^www\./,'');['_ga','_ga_'+ID.slice(2)].forEach(function(n){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain=.'+h;document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'})}
+var c=get();if(c==='yes')load();else if(c!=='no')box.hidden=false;
+document.getElementById('ckY').onclick=function(){set('yes');box.hidden=true;load()};
+document.getElementById('ckN').onclick=function(){set('no');box.hidden=true;clear();if(loaded)gtag('consent','update',{analytics_storage:'denied'})};
+document.getElementById('ckset').onclick=function(){box.hidden=false;document.getElementById('ckY').focus()};
+})();
 </script>
 </body>
 </html>

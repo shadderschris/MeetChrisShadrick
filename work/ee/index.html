@@ -1303,6 +1303,10 @@ body .txt .nh.sub{margin-top:1.6em}
 #ck button.y{background:#F5F2EB;color:#1D1B19}
 #ck button:focus-visible{outline:3px solid #F2A48F;outline-offset:2px}
 .fine #ckset{font:inherit;background:none;border:0;padding:0;margin-left:14px;color:inherit;text-decoration:underline;cursor:pointer;opacity:.8}
+
+/* stage tabs stay on one line at every width; scroll sideways if they ever run out of room */
+.sx-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:0 clamp(14px,1.9vw,28px)}.sx-tabs::-webkit-scrollbar{display:none}.sx-tabs button{flex:none;white-space:nowrap}
+@media(max-width:1200px){.sx-tabs{gap:0 14px}.sx-tabs button{font-size:11.5px;letter-spacing:.04em}}@media(max-width:960px),(max-width:420px){.sx-tabs{gap:0 12px}.sx-tabs button{font-size:11px;letter-spacing:.03em}}
 </style>
 </head>
 <body>

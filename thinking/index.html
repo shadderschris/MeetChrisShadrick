@@ -1608,6 +1608,26 @@ html body section[data-route=thinking] ol.v-th li a b{font-size:21px}html body s
 html body section[data-route=thinking] ol.v-th li a{text-align:left;align-items:flex-start}
 .om li b{color:#1B1023}
 html body .om .om-i{font:18px/1.5 'Hanken Grotesk',sans-serif;color:#2A1F33;margin:0 0 24px;max-width:620px;text-wrap:pretty}
+html body .pick.ch{background:none;box-shadow:none;clip-path:none;color:var(--text);padding:0;margin:clamp(64px,8vw,120px) 0 0}
+html body .pick.ch .ch-q{background:var(--pl);border-image:conic-gradient(var(--pl) 0 0) fill 0/0/0 100vmax;color:var(--ow);padding:clamp(56px,7vw,104px) 0 clamp(60px,7.5vw,112px)}
+html body .pick.ch .pk-i{font-size:clamp(16px,1.25vw,18px);color:var(--lil2);max-width:30em}
+html body .pk-q{gap:clamp(18px,2.2vw,32px);margin-top:clamp(24px,3vw,40px)}
+html body .pk-q li{font-size:clamp(25px,3.2vw,46px)}
+html body .pick.ch h2{font-family:var(--disp);font-weight:700;font-size:clamp(26px,2.9vw,40px);line-height:1.08;letter-spacing:-.03em;color:var(--ink);margin:clamp(64px,8vw,120px) 0 clamp(20px,2.4vw,32px)}
+html body .pick.ch .ch-l{margin:0 0 clamp(64px,8vw,112px);grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(20px,2.4vw,40px);row-gap:0;align-items:start}
+html body .ch-i,html body .ch-i:nth-child(even){background:none;color:var(--ink);padding:0;border-top:1.5px solid var(--ink);display:block}
+html body .ch-i .ch-b{cursor:pointer;position:relative;display:flex;align-items:flex-start;box-sizing:border-box;width:100%;min-height:104px;padding:20px 40px 22px 0;font-size:clamp(18px,1.5vw,21px)}
+html body .ch-i .ch-b::after{display:block;content:"+";position:absolute;right:0;top:14px;transform:none;font-family:var(--sans);font-weight:500;font-size:28px;line-height:1;color:var(--pl)}
+html body .ch-i .ch-b[aria-expanded=true]::after{content:"\2212"}
+html body .ch-i .ch-b:focus-visible{outline:2px solid var(--pl);outline-offset:3px}
+html body .ch-i .ch-p{display:block!important;padding:0 0 26px}
+html body .ch-i .ch-p[hidden]{display:none!important}
+html body .ch-i .ch-p p{color:var(--text)}
+html body .ch-i .ch-l2{display:inline-block;margin:0 16px 0 0}
+@media(max-width:900px){html body .pick.ch .ch-l{grid-template-columns:minmax(0,1fr)}
+html body .ch-i{padding:0}
+html body .ch-i .ch-b{min-height:0;padding:18px 40px 18px 0}
+html body .ch-i .ch-b::after{top:14px;transform:none}}
 </style>
 </head>
 <body>
@@ -1653,9 +1673,11 @@ html body .om .om-i{font:18px/1.5 'Hanken Grotesk',sans-serif;color:#2A1F33;marg
 </section>
 <figure class="v-quote"><h2>Six years working together</h2><blockquote>He truly listens, dives deep into data and insights, and delivers well-evidenced, commercially smart creative strategies. A standout example was in 2021, when he led Avis’ post-pandemic brand messaging, balancing commercial responsiveness, sensitivity, and sustainability.</blockquote><figcaption>Louise Morgan, CMO, Avis</figcaption></figure>
 <section class="pick ch" aria-labelledby="pk-h">
-<h2 id="pk-h">The challenges I love to solve</h2>
+<div class="ch-q">
 <p class="pk-i">I’m as curious about why something happens as I am about what might happen if it changed.</p>
 <ul class="pk-q"><li>What if the biggest barrier to buying an electric car is psychological?</li><li>What if a brand has earned the trust to enter an entirely different market?</li><li>What if something that was commercially unthinkable two years ago is now perfectly viable?</li></ul>
+</div>
+<h2 id="pk-h">The challenges I love to solve</h2>
 <div class="ch-l"><div class="ch-i"><button type="button" class="ch-b" id="ch-b0" aria-expanded="false" aria-controls="ch-p0">Finding a stronger competitive position</button><div class="ch-p" id="ch-p0" role="region" aria-labelledby="ch-b0" hidden><p>I’m particularly interested in the economics of competition. How do businesses in a category make their money? What can one afford to do that another can’t? Where have competitors become remarkably alike? These questions often reveal possibilities for positioning a brand that a conventional communications audit would miss.</p><a class="ch-l2" href="#work-ferrellgas">See it in Ferrellgas</a></div></div><div class="ch-i"><button type="button" class="ch-b" id="ch-b1" aria-expanded="false" aria-controls="ch-p1">Making a complex business easier to understand and buy from</button><div class="ch-p" id="ch-p1" role="region" aria-labelledby="ch-b1" hidden><p>Businesses tend to organise their propositions around the way they operate. Customers rarely have the same mental model. I work with product specialists, commercial teams and customers to establish how a business’s collective expertise could be organised around the problems people actually need solving.</p><a class="ch-l2" href="#work-fraud">See it in Verisk</a></div></div><div class="ch-i"><button type="button" class="ch-b" id="ch-b2" aria-expanded="false" aria-controls="ch-p2">Understanding why customers aren’t choosing you</button><div class="ch-p" id="ch-p2" role="region" aria-labelledby="ch-b2" hidden><p>People are often unreliable witnesses to their own decisions. I draw on behavioural science to explore the influence of habit, emotion, perceived risk and social expectations on what people buy. I’m particularly curious about the circumstances in which people behave quite differently from how they intended.</p><a class="ch-l2" href="#work-avis">See it in Avis</a></div></div><div class="ch-i"><button type="button" class="ch-b" id="ch-b3" aria-expanded="false" aria-controls="ch-p3">Finding new audiences and sources of growth</button><div class="ch-p" id="ch-p3" role="region" aria-labelledby="ch-b3" hidden><p>A business can spend decades accumulating expertise, relationships and brand equity without exhausting its commercial potential. I explore where those assets might have unexpected value, develop propositions for new audiences and establish whether there’s sufficient demand to justify investment.</p><a class="ch-l2" href="#work-levelup">See it in NHS Level Up</a></div></div><div class="ch-i"><button type="button" class="ch-b" id="ch-b4" aria-expanded="false" aria-controls="ch-p4">Developing the strategic idea behind a major campaign</button><div class="ch-p" id="ch-p4" role="region" aria-labelledby="ch-b4" hidden><p>I love the moment a familiar subject becomes interesting again. An overlooked ritual, a contradiction in human behaviour or a peculiarity of the brand itself can completely change the direction of a brief. I work closely with creatives to see how far that discovery can take a brand.</p><a class="ch-l2" href="#work-mercedes">See it in Mercedes-AMG F1</a></div></div><div class="ch-i"><button type="button" class="ch-b" id="ch-b5" aria-expanded="false" aria-controls="ch-p5">Working out what AI makes possible and what becomes more valuable as a result</button><div class="ch-p" id="ch-p5" role="region" aria-labelledby="ch-b5" hidden><p>I’m curious about what happens when something previously expensive, scarce or difficult becomes available to everyone. Where does competitive advantage move? What might people become willing to pay a premium for? I work with businesses to explore these changing economics and develop new products, services and ways of working.</p><a class="ch-l2" href="#work-unilever">See it in Unilever</a><a class="ch-l2" href="#work-askmd">See it in Sharecare AskMD</a></div></div></div>
 </section>
 <script>
@@ -2278,6 +2300,5 @@ document.getElementById('ckN').onclick=function(){set('no');box.hidden=true;clea
 function reopen(){box.hidden=false;document.getElementById('ckY').focus()}document.getElementById('ckset').onclick=reopen;var k2=document.getElementById('ckset2');if(k2)k2.onclick=reopen;
 })();
 </script>
-<script>(function(){var m=matchMedia('(min-width:901px)');function f(){document.querySelectorAll('.ch-i .ch-b').forEach(function(b){var p=document.getElementById(b.getAttribute('aria-controls'));if(m.matches){b.setAttribute('aria-expanded','true');b.setAttribute('tabindex','-1');if(p)p.hidden=false}else{b.removeAttribute('tabindex');b.setAttribute('aria-expanded','false');if(p)p.hidden=true}})}f();m.addEventListener('change',f)})();</script>
 </body>
 </html>

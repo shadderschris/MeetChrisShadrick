@@ -11,6 +11,11 @@
       ],
       "destination": "https://www.meetchrisshadrick.com/$1",
       "permanent": true
+    },
+    {
+      "source": "/src/(.*)",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }

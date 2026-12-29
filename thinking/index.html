@@ -2182,11 +2182,12 @@ html body .ch-i .ch-b::after{top:14px;transform:none}}
 <p>This is the personal website of Chris Shadrick, based in London. I am the data controller for anything collected here.</p>
 <h2 class="v-grp">What I collect</h2>
 <p>If you accept analytics cookies, Google Analytics records which pages you view, roughly where you are, what device and browser you use, and how you arrived. It does this using cookies called _ga and _ga_ followed by an identifier. If you decline, the Google Analytics tag is never loaded and nothing is collected.</p>
+<p>If you accept, I also use Leadfeeder, a service from Dealfront, to see which companies visit the site. It uses your IP address to work out which organisation a visit is likely to have come from, and records the pages viewed, how long for and how the visit arrived. It sets a cookie called _lfa, which lasts for up to a year. It is designed to identify companies. It does not tell me the name of the individual who visited. If you decline, Leadfeeder is never loaded.</p>
 <p>The site is hosted by Vercel, which keeps standard server logs such as IP addresses for security and reliability. I do not use that information to identify anyone.</p>
 <h2 class="v-grp">Why</h2>
-<p>To see which pieces of work get read, so that I can improve the site. The legal basis is your consent, which you can withdraw at any time using Cookie settings in the footer.</p>
+<p>To see which pieces of work get read, so that I can improve the site, and to understand which organisations are interested in my work. The legal basis is your consent, which you can withdraw at any time using Cookie settings in the footer.</p>
 <h2 class="v-grp">Who sees it</h2>
-<p>Google processes analytics data on my behalf and may transfer it outside the UK under its standard safeguards. I do not sell or share it with anyone else. Analytics data is kept for the retention period set in my Google Analytics account.</p>
+<p>Google processes analytics data on my behalf and may transfer it outside the UK under its standard safeguards. Dealfront processes Leadfeeder data on my behalf. I do not sell or share it with anyone else. Analytics data is kept for the retention period set in my Google Analytics account.</p>
 <h2 class="v-grp">Your rights</h2>
 <p>You can ask to see, correct or delete any personal data I hold about you, or object to how I use it. Get in touch through the <a href="#contact">contact page</a>. If you are unhappy with my answer, you can complain to the Information Commissioner&#8217;s Office at <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>.</p>
 <p><button id="ckset2" type="button" class="v-act" style="background:none;border:0;padding:0;cursor:pointer;font:inherit;font-weight:700">Change your cookie choice</button></p>
@@ -2283,17 +2284,18 @@ if(false){sx.classList.add('auto');t=setInterval(tick,D);sx.addEventListener('mo
 const rows=document.querySelectorAll('.v-ix li');if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.6});rows.forEach(r=>io.observe(r))}else rows.forEach(r=>r.classList.add('in'));})();
 
 </script>
-<div id="ck" role="dialog" aria-label="Cookie consent" hidden><p>I use Google Analytics to see which pages get read. It sets cookies only if you accept. Nothing is collected if you decline. <a href="#privacy" style="color:inherit">Privacy</a></p><button class="y" type="button" id="ckY">Accept</button><button type="button" id="ckN">Decline</button></div>
+<div id="ck" role="dialog" aria-label="Cookie consent" hidden><p>I use Google Analytics to see which pages get read and Leadfeeder to see which companies visit. Both set cookies only if you accept. Nothing is collected if you decline. <a href="#privacy" style="color:inherit">Privacy</a></p><button class="y" type="button" id="ckY">Accept</button><button type="button" id="ckN">Decline</button></div>
 <script>
 (function(){
 var ID='G-9RBBL7P8MV',K='ck-consent',box=document.getElementById('ck'),loaded=false;
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
-function load(){if(loaded)return;loaded=true;gtag('consent','update',{analytics_storage:'granted'});var t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(t);gtag('js',new Date());gtag('config',ID)}
+function load(){if(loaded)return;loaded=true;gtag('consent','update',{analytics_storage:'granted'});var t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(t);gtag('js',new Date());gtag('config',ID);lf()}
+function lf(){window.ldfdr=window.ldfdr||function(){(ldfdr._q=ldfdr._q||[]).push([].slice.call(arguments))};var f=document.createElement('script');f.async=true;f.src='https://sc.lfeeder.com/lftracker_v1_DzLR5a5B6B68BoQ2.js';document.head.appendChild(f)}
 window.cTrack=function(n,p){if(loaded)gtag('event',n,p||{})};document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('mailto:')===0)cTrack('click_email');else if(h.indexOf('linkedin.com')>-1)cTrack('click_linkedin')});
 function get(){try{return localStorage.getItem(K)}catch(e){return null}}
 function set(v){try{localStorage.setItem(K,v)}catch(e){}}
-function clear(){var h=location.hostname.replace(/^www\./,'');['_ga','_ga_'+ID.slice(2)].forEach(function(n){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain=.'+h;document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'})}
+function clear(){var h=location.hostname.replace(/^www\./,'');['_ga','_ga_'+ID.slice(2),'_lfa','_lfa_consent','_lfa_expiry'].forEach(function(n){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain=.'+h;document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'});try{localStorage.removeItem('_lfa')}catch(e){}}
 var c=get();if(c==='yes')load();else if(c!=='no')box.hidden=false;
 document.getElementById('ckY').onclick=function(){set('yes');box.hidden=true;load()};
 document.getElementById('ckN').onclick=function(){set('no');box.hidden=true;clear();if(loaded)gtag('consent','update',{analytics_storage:'denied'})};

@@ -5,7 +5,7 @@ import re,json,os,html as H,datetime
 from PIL import Image
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 B='https://www.meetchrisshadrick.com'
-SLUG={'work':'work','about':'about','thinking':'thinking','contact':'contact','privacy':'privacy',
+SLUG={'work':'work','about':'about','thinking':'thinking','thinking-with-ai':'thinking-with-ai','contact':'contact','privacy':'privacy',
 'work-askmd':'work/sharecare-askmd','work-wgc':'work/westlake','work-unilever':'work/unilever','work-avis':'work/avis','work-ee':'work/ee','work-fraud':'work/verisk','work-zipcar':'work/zipcar','work-mercedes':'work/mercedes-f1','work-ferrellgas':'work/ferrellgas','work-weekender':'work/avis-mercedes-benz','work-densdeck':'work/densdeck','work-hyundai':'work/hyundai','work-levelup':'work/nhs-level-up','work-mg':'work/mg','work-victorinox':'work/victorinox'}
 src=open(R+'/src/site.html',encoding='utf-8').read()
 meta=json.loads(re.search(r'const META=(\{.*?\});\n',src,re.S).group(1))

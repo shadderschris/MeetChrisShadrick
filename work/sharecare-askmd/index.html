@@ -1662,6 +1662,20 @@ html body section[data-route=thinking-with-ai] .ai-end{margin-bottom:clamp(64px,
 @media(max-width:800px){html body section[data-route=thinking-with-ai] .ai-ba{grid-template-columns:1fr}html body section[data-route=thinking-with-ai] .ai-band .ai-t{margin-left:0}}
 html body a.ai-in{color:#1B1023;font-weight:700;text-decoration:underline;text-decoration-color:#FF6B57;text-decoration-thickness:2px;text-underline-offset:5px}
 html body footer.site .fl nav{display:flex;flex-wrap:wrap;gap:10px 22px;min-width:0;max-width:100%}html body footer.site .fl nav a{margin:0;white-space:nowrap}
+
+html body .fqs{max-width:760px;margin:clamp(64px,8vw,112px) auto clamp(64px,8vw,112px);scroll-margin-top:96px}
+html body .fqs h2{font:700 clamp(28px,3.4vw,46px)/1.08 var(--disp);letter-spacing:-.03em;color:var(--ink);margin:0 0 28px;text-wrap:balance}
+html body .fqs h3{font:700 16px/1.4 var(--sans);color:var(--ink);margin:40px 0 12px}
+html body .fq-i{border-top:1.5px solid var(--ink)}
+html body .fq-i h4{margin:0;font:inherit}
+html body .fq-b{all:unset;box-sizing:border-box;display:block;width:100%;position:relative;cursor:pointer;padding:18px 40px 18px 0;font:700 clamp(18px,1.5vw,21px)/1.25 var(--disp);letter-spacing:-.025em;color:var(--ink)}
+html body .fq-b::after{content:"+";position:absolute;right:0;top:14px;font:500 28px/1 var(--sans);color:var(--pl)}
+html body .fq-b[aria-expanded=true]::after{content:"\2212"}
+html body .fq-b:focus-visible{outline:2px solid var(--pl);outline-offset:3px}
+html body .fq-p{padding:0 0 22px}
+html body .fq-p[hidden]{display:none}
+html body .fq-p p{margin:0 0 12px;font-size:17px;line-height:1.6;color:var(--text);max-width:62ch}
+html body .fq-p a{color:var(--ink);text-decoration:underline;text-decoration-color:#FF6B57;text-decoration-thickness:2px;text-underline-offset:4px}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.meetchrisshadrick.com/#website","url":"https://www.meetchrisshadrick.com/","name":"Chris Shadrick","inLanguage":"en-GB","publisher":{"@id":"https://www.meetchrisshadrick.com/#chris"}},{"@type":"Person","@id":"https://www.meetchrisshadrick.com/#chris","name":"Chris Shadrick","jobTitle":"Independent strategist","url":"https://www.meetchrisshadrick.com/","image":"https://www.meetchrisshadrick.com/img/chris-shadrick.webp","sameAs":["https://www.linkedin.com/in/chrisshadrick"],"address":{"@type":"PostalAddress","addressLocality":"London","addressCountry":"GB"},"knowsAbout":["Brand strategy","Competitive strategy","Behavioural science","Proposition innovation","Commercial implications of AI"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Birkbeck, University of London"}},{"@type":"WebPage","@id":"https://www.meetchrisshadrick.com/work/sharecare-askmd#page","url":"https://www.meetchrisshadrick.com/work/sharecare-askmd","name":"Positioning Strategy Case Study: AskMD | Chris Shadrick","description":"Positioning and value proposition for Sharecare AskMD: how to compete when ChatGPT Health can already answer your customers' health questions.","inLanguage":"en-GB","isPartOf":{"@id":"https://www.meetchrisshadrick.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://www.meetchrisshadrick.com/img/og/sharecare-askmd.jpg"},"about":{"@id":"https://www.meetchrisshadrick.com/#chris"}},{"@type":"Article","@id":"https://www.meetchrisshadrick.com/work/sharecare-askmd#article","headline":"How do you compete with ChatGPT Health when it can already answer your customers’ health questions?","description":"Positioning and value proposition for Sharecare AskMD: how to compete when ChatGPT Health can already answer your customers' health questions.","image":"https://www.meetchrisshadrick.com/img/og/sharecare-askmd.jpg","inLanguage":"en-GB","author":{"@id":"https://www.meetchrisshadrick.com/#chris"},"publisher":{"@id":"https://www.meetchrisshadrick.com/#chris"},"mainEntityOfPage":{"@id":"https://www.meetchrisshadrick.com/work/sharecare-askmd#page"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.meetchrisshadrick.com/"},{"@type":"ListItem","position":2,"name":"Work","item":"https://www.meetchrisshadrick.com/work"},{"@type":"ListItem","position":3,"name":"Positioning Strategy Case Study: AskMD","item":"https://www.meetchrisshadrick.com/work/sharecare-askmd"}]}]}</script>
 </head>
@@ -1721,10 +1735,11 @@ html body footer.site .fl nav{display:flex;flex-wrap:wrap;gap:10px 22px;min-widt
 </main>
 
 
+<script>addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".fq-b");if(!b)return;var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));document.getElementById(b.getAttribute("aria-controls")).hidden=o});</script>
 <footer class="site sg"><div class="wrap">
 <span class="s-lab" style="opacity:.6">Contact</span>
 <p class="s-d fbig">If you&#8217;re working out where your business will find its next advantage, then let&#8217;s work it out together. <a href="mailto:crissitt@me.com" target="_blank" rel="noopener">Get in touch.</a></p>
-<div class="fl"><a href="mailto:crissitt@me.com" target="_blank" rel="noopener">crissitt@me.com</a><a href="https://www.linkedin.com/in/chrisshadrick" target="_blank" rel="noopener">LinkedIn</a><span>London</span><nav aria-label="Footer"><a href="/work">Work</a><a href="/about">About</a><a href="/thinking">Thinking</a><a href="/thinking-with-ai">Thinking with AI</a><a href="/contact">Contact</a></nav></div>
+<div class="fl"><a href="mailto:crissitt@me.com" target="_blank" rel="noopener">crissitt@me.com</a><a href="https://www.linkedin.com/in/chrisshadrick" target="_blank" rel="noopener">LinkedIn</a><span>London</span><nav aria-label="Footer"><a href="/work">Work</a><a href="/about">About</a><a href="/thinking">Thinking</a><a href="/thinking-with-ai">Thinking with AI</a><a href="/contact">Contact</a><a href="/contact#working-with-me">Working with me</a></nav></div>
 <p class="fine">Client work shown with figures as reported at the time.<a href="/privacy" style="margin-left:14px;color:inherit">Privacy</a><button id="ckset" type="button">Cookie settings</button></p>
 </div></footer>
 <script>
